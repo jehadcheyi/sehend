@@ -4,6 +4,23 @@
     "update": false,
     "vpn": false,
     "update_url": "",
+    "category_order": [
+      "کوردی Kurdi",
+      "Documentary",
+      "عربی Arabic",
+      "زاروکان Kids",
+      "وەرزش Sport",
+      "ترکی Turkish",
+      "ئیرانی Irani",
+      "ئیسلامی Islam",
+      "فلم Movies",
+      "International",
+      "رادیو Radio"
+    ],
+    "special_categories": [
+      "⭐ Favorites",
+      "All Channels"
+    ]
   },
   "channels": [
     {
