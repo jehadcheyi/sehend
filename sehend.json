@@ -3,8 +3,8 @@
     "vpn": false,
     "activation": true,
     "update": true,
-    "update_url": "https://huggingface.co/spaces/jehadjamal/tv/resolve/main/DILJAN%20TV%20v1.9.6%2032.apk",
-    "update_version_code": 33,
+    "update_url": "https://huggingface.co/spaces/jehadjamal/tv/resolve/main/DILJAN%20TV%20v1.9.6%204.apk",
+    "update_version_code": 40,
     "update_version_name": "1.9.6",
     "update_notes": "باشتر - بلەزتر - کەنالێن پتر",
     "category_order": [
