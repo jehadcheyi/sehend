@@ -1379,8 +1379,8 @@
     {
       "title": "Befrin TV",
       "name": "Befrin TV",
-      "stream_url": "https://cdn.karwan.tv/befrin-tv/tracks-v1a1/mono.m3u8",
-      "url": "https://cdn.karwan.tv/befrin-tv/tracks-v1a1/mono.m3u8",
+      "stream_url": "http://max4kcdn.com:8080/live/5161699711/3840575058/30587.ts",
+      "url": "http://max4kcdn.com:8080/live/5161699711/3840575058/30587.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
