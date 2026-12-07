@@ -1,8 +1,8 @@
 {
   "settings": {
     "vpn": false,
-    "activation": false,
-    "update": false,
+    "activation": true,
+    "update": true,
     "update_url": "https://huggingface.co/spaces/jehadjamal/tv/resolve/main/DILJAN%20TV%201.9.9%2041.apk",
     "update_version_code": 45,
     "update_version_name": "1.9.13",
