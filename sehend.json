@@ -39,17 +39,6 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7f48aLO3Jy5kHyB1rAT23Levdw5XdaQEkM4TmR9fbQg&s"
     },
     {
-      "title": "Dasnya tv",
-      "name": "Dasnya tv",
-      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392763.m3u8",
-      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392763.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtPQLU5Xcl221YAOX0ltkE2tNgX8XTaTynfKl-5WK4_w&s"
-    },
-    {
       "title": "WAAR TV",
       "name": "WAAR TV",
       "stream_url": "http://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8",
@@ -246,6 +235,17 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1xHDbUySg5nmTYu-SP0RrpNDvle9bA1WvLrAXWr4EA&s=10"
+    },
+    {
+      "title": "Dasnya tv",
+      "name": "Dasnya tv",
+      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392763.m3u8",
+      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392763.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtPQLU5Xcl221YAOX0ltkE2tNgX8XTaTynfKl-5WK4_w&s"
     },
     {
       "title": "Utv duhok",
