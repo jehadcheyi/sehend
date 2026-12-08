@@ -37,6 +37,7 @@
     {
       "title": "Duhok",
       "name": "Duhok",
+      "stream_url": "http://ztv01.info:8080/play/live.php?mac=00:1A:79:6E:2A:20&stream=802141&extension=m3u8",
       "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/607499.ts",
       "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/607499.ts",
       "referer": "",
