@@ -325,6 +325,17 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17903859.png?v=3"
     },
     {
+      "title": "Ishtar TV",
+      "name": "Ishtar TV",
+      "stream_url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
+      "url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://i.imgur.com/qzApokm.png"
+    },
+    {
       "title": "DENGE ZELAL",
       "name": "DENGE ZELAL",
       "stream_url": "http://dengezelaltv.com/hls/yayin/index.m3u8",
@@ -850,17 +861,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://upload.wikimedia.org/wikipedia/fa/thumb/e/e4/Kermanshah_Zaghros.svg/960px-Kermanshah_Zaghros.svg.png"
-    },
-    {
-      "title": "Ishtar TV",
-      "name": "Ishtar TV",
-      "stream_url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
-      "url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/qzApokm.png"
     },
     {
       "title": "Kurdistan 24 (K24)",
