@@ -30,8 +30,8 @@
     {
       "title": "Duhok",
       "name": "Duhok",
-      "stream_url": "http://ztv01.info:8080/play/live.php?mac=00:1A:79:6E:2A:20&stream=802141&extension=m3u8",
-      "url": "http://ztv01.info:8080/play/live.php?mac=00:1A:79:6E:2A:20&stream=802141&extension=m3u8",
+      "stream_url": "http://rahmmax.org:2052/live/88577072662804/15518509928643/601457.ts",
+      "url": "http://rahmmax.org:2052/live/88577072662804/15518509928643/601457.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -228,8 +228,8 @@
     {
       "title": "KURDMAX SHOW ",
       "name": "KURDMAX SHOW ",
-      "stream_url": "http://live.8kultra.org/live/mk6hsfGs/m8X1use/701668.ts",
-      "url": "http://live.8kultra.org/live/mk6hsfGs/m8X1use/701668.ts",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -239,8 +239,8 @@
     {
       "title": "KURDMAX SHOW SORANI",
       "name": "KURDMAX SHOW SORANI",
-      "stream_url": "http://live.8kultra.org/live/mk6hsfGs/m8X1use/701661.ts",
-      "url": "http://live.8kultra.org/live/mk6hsfGs/m8X1use/701661.ts",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -261,8 +261,8 @@
     {
       "title": "Zaxo tv",
       "name": "Zaxo tv",
-      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/601568.ts",
-      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/601568.ts",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -292,17 +292,6 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630245.png?v=2"
     },
     {
-      "title": "Gewher HD",
-      "name": "Gewher HD",
-      "stream_url": "https://cdn.karwan.tv/gewher-tv/tracks-v1a1/mono.m3u8",
-      "url": "https://cdn.karwan.tv/gewher-tv/tracks-v1a1/mono.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17616451.png?v=4"
-    },
-    {
       "title": "KANI",
       "name": "KANI",
       "stream_url": "http://77.0055.info/live/mh13928/shp5262782/212822.ts",
@@ -323,39 +312,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17616449.png?v=3"
-    },
-    {
-      "title": "Befrin TV",
-      "name": "Befrin TV",
-      "stream_url": "https://cdn.karwan.tv/befrin-tv/tracks-v1a1/mono.m3u8",
-      "url": "https://cdn.karwan.tv/befrin-tv/tracks-v1a1/mono.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ4i_gTxNFM9kiMfWq7nK8dCdxgyTXedmk6Q"
-    },
-    {
-      "title": "Niroj HD",
-      "name": "Niroj HD",
-      "stream_url": "https://iptv-link.short.gy/Niroj_HD.m3u8",
-      "url": "https://iptv-link.short.gy/Niroj_HD.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17702036.png?v=13"
-    },
-    {
-      "title": "DEVER TV",
-      "name": "DEVER TV",
-      "stream_url": "http://udvwmxiv.qvpng.com:80/live/XXHL6MRP/8AF95M75/98897.ts",
-      "url": "http://udvwmxiv.qvpng.com:80/live/XXHL6MRP/8AF95M75/98897.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17922672.png?v=1"
     },
     {
       "title": "PÊŞMERGE TV",
@@ -391,17 +347,6 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmduNT6SN_GiihFAVCTOyXhcE9Dc4hD-WoG6c-wVO56Q&s"
     },
     {
-      "title": "Biner tv",
-      "name": "Biner tv",
-      "stream_url": "http://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8",
-      "url": "http://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://files.cdn-files-a.com/uploads/278563/800_6aa01c1fe8fea.png"
-    },
-    {
       "title": "Mix kurd ",
       "name": "Mix kurd ",
       "stream_url": "http://avrstream.com:1935/live/Mix-kurdy/tracks-v1a1/mono.m3u8",
@@ -422,17 +367,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuNhGfjJfyJ5mkGWy-rcX6i1jyfuyTvPJHsz2u1CSrViVQPoJhBFkOrM2A&s=10"
-    },
-    {
-      "title": "Oremar tv",
-      "name": "Oremar tv",
-      "stream_url": "http://183.giatvcdn.com/giatv/giatv-stv/StvOREMAR/chunks.m3u8",
-      "url": "http://183.giatvcdn.com/giatv/giatv-stv/StvOREMAR/chunks.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://files.cdn-files-a.com/uploads/278563/800_6aafd3e50686f.png"
     },
     {
       "title": "Kurd 4k",
@@ -501,17 +435,6 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17702053.png?v=3"
     },
     {
-      "title": "Utv hawler",
-      "name": "Utv hawler",
-      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/601508.ts",
-      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/601508.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17702054.png?v=2"
-    },
-    {
       "title": "SPEDA TV",
       "name": "SPEDA TV",
       "stream_url": "https://www.speda1.site/upload/images/spedahd.m3u8",
@@ -543,74 +466,7 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17702058.png?v=2"
-    },
-    {
-      "title": "RED TV",
-      "name": "RED TV",
-      "stream_url": "http://avrstream.com:1935/live/REDTV/playlist.m3u8",
-      "url": "http://avrstream.com:1935/live/REDTV/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630249.png?v=2"
-    },
-    {
-      "title": "RENG TV",
-      "name": "RENG TV",
-      "stream_url": "http://dana4kpro.com:8080/Kabeera00/f520ec5gf/392669",
-      "url": "http://dana4kpro.com:8080/Kabeera00/f520ec5gf/392669",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630247.png?v=2"
-    },
-    {
-      "title": "NIGA TV",
-      "name": "NIGA TV",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601447.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601447.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17664926.png?v=4"
-    },
-    {
-      "title": "MMN SHOW",
-      "name": "MMN SHOW",
-      "stream_url": "http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8",
-      "url": "http://mmn.mypsx.net:1935/live/mmnhddshow/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737280.png?v=4"
-    },
-    {
-      "title": "MMN DRAMA",
-      "name": "MMN DRAMA",
-      "stream_url": "http://mmn.mypsx.net:1935/live/mmnhddrama/playlist.m3u8",
-      "url": "http://mmn.mypsx.net:1935/live/mmnhddrama/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737281.png?v=4"
-    },
-    {
-      "title": "MMN ACTION",
-      "name": "MMN ACTION",
-      "stream_url": "http://mmn.mypsx.net:1935/live/mmnhdaction/playlist.m3u8",
-      "url": "http://mmn.mypsx.net:1935/live/mmnhdaction/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17904853.png?v=2"
-    },
-    {
+    },    {
       "title": "BNAR ACTION TV",
       "name": "BNAR ACTION TV",
       "stream_url": "https://cdn.karwan.tv/bnar-action/index.m3u8",
@@ -631,17 +487,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt5dI2ThercHfhk_KCjQgo3y-UP4T1DmVKeC318bOCSD7c0v1GoVuWkQM&s=10"
-    },
-    {
-      "title": "Soran ",
-      "name": "Soran ",
-      "stream_url": "http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8",
-      "url": "http://avrstream.com:1935/live/SoranEntertainment/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsNOaU-xn67XoVFmpUTcBzf3ICh99qzHr7gtLCIOcqiQ"
     },
     {
       "title": "AVAR TV",
@@ -699,28 +544,6 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17652236.png?v=2"
     },
     {
-      "title": "NEWLINE 1",
-      "name": "NEWLINE 1",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601449.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601449.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17666474.png?v=2"
-    },
-    {
-      "title": "NEWLINE 2",
-      "name": "NEWLINE 2",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601450.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601450.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17666475.png?v=2"
-    },
-    {
       "title": "NEWLINE drama",
       "name": "NEWLINE drama",
       "stream_url": "http://007799.link/live/373887646/83307738037/212780.ts",
@@ -741,17 +564,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737225.png?v=2"
-    },
-    {
-      "title": "Astera show",
-      "name": "Astera show",
-      "stream_url": "http://m3u.pro:88/live/tbpxZUpgPRFvO3e/Z2zKUYjQ316hvHc/190025.ts",
-      "url": "http://m3u.pro:88/live/tbpxZUpgPRFvO3e/Z2zKUYjQ316hvHc/190025.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17664944.png?v=6"
     },
     {
       "title": "Astera family ",
@@ -778,8 +590,8 @@
     {
       "title": "Infinity tv",
       "name": "Infinity tv",
-      "stream_url": "https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8",
-      "url": "https://cdn.karwan.tv/infinity-tv/tracks-v1a1/mono.m3u8",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/891401.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/891401.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -840,28 +652,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcsnssPEUuOZFUUiQZ99QXAc-HvJHarixsTWmC4HNPeyv_iwPVOit5VWI&s"
-    },
-    {
-      "title": "SHAR TV",
-      "name": "SHAR TV",
-      "stream_url": "http://avrstream.com:1935/live/SHARTV/playlist.m3u8",
-      "url": "http://avrstream.com:1935/live/SHARTV/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShfcOAhekc-ucxe6MKsW_Fbt5azBTxoFQXgTW0tqB2QA&s"
-    },
-    {
-      "title": "K21",
-      "name": "K21",
-      "stream_url": "https://183.bozztv.com/giatv/giatv-kanali21/kanali21/playlist.m3u8",
-      "url": "https://183.bozztv.com/giatv/giatv-kanali21/kanali21/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0DpQXgeIjM-tcaRTsZn9dMc_chRUAIjtKB__PcRiAdw&s=10"
     },
     {
       "title": "Jin tv",
@@ -928,17 +718,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuzhdb2ryVs7lGmwOwLYYq3MSz6K9fo-TFI6ljRxK1vw&s=10"
-    },
-    {
-      "title": "Kanal 30",
-      "name": "Kanal 30",
-      "stream_url": "https://kanal30.zemmedya.online/hls/yayin/index.m3u8",
-      "url": "https://kanal30.zemmedya.online/hls/yayin/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": ""
     },
     {
       "title": "ROJAVA TV",
@@ -1029,17 +808,6 @@
       "logo": "https://i.imgur.com/D6KBLB8.png"
     },
     {
-      "title": "MED MUZIK",
-      "name": "MED MUZIK",
-      "stream_url": "http://54.36.110.140/live3/live3.m3u8",
-      "url": "http://54.36.110.140/live3/live3.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/gtUFmCD.png"
-    },
-    {
       "title": "ZAROK TV",
       "name": "ZAROK TV",
       "stream_url": "https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8",
@@ -1106,39 +874,6 @@
       "logo": "https://i.imgur.com/9QWs2ms.png"
     },
     {
-      "title": "Kurdistan 24 (K24) [Server 2]",
-      "name": "Kurdistan 24 (K24) [Server 2]",
-      "stream_url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
-      "url": "https://livecdn.premiumfree.tv/afxpstr/K24Backup/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/9QWs2ms.png"
-    },
-    {
-      "title": "Parwarda TV Duhok",
-      "name": "Parwarda TV Duhok",
-      "stream_url": "https://parwarda.unitedmixmedia.tv/Parwardayi_Duhok/index.m3u8",
-      "url": "https://parwarda.unitedmixmedia.tv/Parwardayi_Duhok/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.ytimg.com/vi/_vWqldgsgSk/sddefault.jpg"
-    },
-    {
-      "title": "Parwarda TV Hawler",
-      "name": "Parwarda TV Hawler",
-      "stream_url": "https://parwarda.unitedmixmedia.tv/Parwardayi_Hawler/index.m3u8",
-      "url": "https://parwarda.unitedmixmedia.tv/Parwardayi_Hawler/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.ytimg.com/vi/_vWqldgsgSk/sddefault.jpg"
-    },
-    {
       "title": "Rudaw TV",
       "name": "Rudaw TV",
       "stream_url": "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
@@ -1194,17 +929,6 @@
       "logo": ""
     },
     {
-      "title": "Parwarda TV Sulaimani",
-      "name": "Parwarda TV Sulaimani",
-      "stream_url": "https://parwarda.unitedmixmedia.tv/Parwarda/index.m3u8",
-      "url": "https://parwarda.unitedmixmedia.tv/Parwarda/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.ytimg.com/vi/_vWqldgsgSk/sddefault.jpg"
-    },
-    {
       "title": "WAAR TV [Server 2]",
       "name": "WAAR TV [Server 2]",
       "stream_url": "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8",
@@ -1249,39 +973,6 @@
       "logo": "https://i.postimg.cc/mTrjSq4N/baxcha.png"
     },
     {
-      "title": "Afarin TV [Server 2]",
-      "name": "Afarin TV [Server 2]",
-      "stream_url": "https://5ab29cc78f681.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "url": "https://5ab29cc78f681.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.postimg.cc/mTrjSq4N/baxcha.png"
-    },
-    {
-      "title": "Mix Kurdy",
-      "name": "Mix Kurdy",
-      "stream_url": "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8",
-      "url": "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/WHeH5i7.png"
-    },
-    {
-      "title": "Mix Kurdy [Server 2]",
-      "name": "Mix Kurdy [Server 2]",
-      "stream_url": "http://avrstream.com:1935/live/Mix-kurdy/playlist.m3u8",
-      "url": "http://avrstream.com:1935/live/Mix-kurdy/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/WHeH5i7.png"
-    },
-    {
       "title": "ZAROK TV [Server 2]",
       "name": "ZAROK TV [Server 2]",
       "stream_url": "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8",
@@ -1293,17 +984,6 @@
       "logo": "https://i.imgur.com/o0eevnb.png"
     },
     {
-      "title": "AVAR TV [Server 2]",
-      "name": "AVAR TV [Server 2]",
-      "stream_url": "https://avr.host247.net/live/AvarTv/playlist.m3u8",
-      "url": "https://avr.host247.net/live/AvarTv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/JazFBkW.jpeg"
-    },
-    {
       "title": "Kurd 7 TV",
       "name": "Kurd 7 TV",
       "stream_url": "http://avrstream.com:1935/live/Kurd7HD/playlist.m3u8",
@@ -1313,28 +993,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://i.postimg.cc/wq4bJV87/KURD7.png"
-    },
-    {
-      "title": "Payam TV",
-      "name": "Payam TV",
-      "stream_url": "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8",
-      "url": "https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/qySEibb.png"
-    },
-    {
-      "title": "Payam TV [Server 2]",
-      "name": "Payam TV [Server 2]",
-      "stream_url": "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8",
-      "url": "https://media2.streambrothers.com:1936/8218/8218/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/qySEibb.png"
     },
     {
       "title": "Ala TV",
@@ -1414,39 +1072,6 @@
       "logo": "https://i.imgur.com/x4KCQlH.png"
     },
     {
-      "title": "HALABJA TV HD",
-      "name": "HALABJA TV HD",
-      "stream_url": "http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8",
-      "url": "http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": ""
-    },
-    {
-      "title": "Hormizyar TV",
-      "name": "Hormizyar TV",
-      "stream_url": "http://avrstream.com:1935/live/HormzyarHD/tracks-v1a1/mono.m3u8",
-      "url": "http://avrstream.com:1935/live/HormzyarHD/tracks-v1a1/mono.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://image.winudf.com/v2/image1/aG9ybXp5YXIuaGRfaWNvbl8xNjgzNDg1ODQ4XzAyNA/icon.webp?w=140&fakeurl=1&type=.webp"
-    },
-    {
-      "title": "KURDISTAN TV [Server 2]",
-      "name": "KURDISTAN TV [Server 2]",
-      "stream_url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
-      "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/mjQptpc.png"
-    },
-    {
       "title": "Mihrab TVHD",
       "name": "Mihrab TVHD",
       "stream_url": "http://bblserver.ddns.net:1935/live/mihrabfm/playlist.m3u8",
@@ -1458,28 +1083,6 @@
       "logo": ""
     },
     {
-      "title": "Nat Geo",
-      "name": "Nat Geo",
-      "stream_url": "https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8",
-      "url": "https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Natgeologo.svg"
-    },
-    {
-      "title": "Nat Geo World",
-      "name": "Nat Geo World",
-      "stream_url": "https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8",
-      "url": "https://stream8.cinerama.uz/1042/tracks-v1a1/mono.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Natgeologo.svg"
-    },
-    {
       "title": "SHAMS TV [Server 2]",
       "name": "SHAMS TV [Server 2]",
       "stream_url": "https://stream.shams.tv/hls/0/stream.m3u8",
@@ -1489,17 +1092,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://i.postimg.cc/PJdsTyx8/shamstv.png"
-    },
-    {
-      "title": "SHAR TV [Server 2]",
-      "name": "SHAR TV [Server 2]",
-      "stream_url": "http://avrstream.com:1935/live/SHARTV/tracks-v1a1/mono.m3u8",
-      "url": "http://avrstream.com:1935/live/SHARTV/tracks-v1a1/mono.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.postimg.cc/GLy7cXVK/shar.png"
     },
     {
       "title": "Shna TV",
@@ -1533,28 +1125,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Love_Nature_logo_%282025%29.svg"
-    },
-    {
-      "title": "Kurd cinema action ",
-      "name": "Kurd cinema action ",
-      "stream_url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/280481.ts",
-      "url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/280481.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17656498.png?v=12"
-    },
-    {
-      "title": "Kurd cinema ",
-      "name": "Kurd cinema ",
-      "stream_url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/171877.ts",
-      "url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/171877.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737271.png?v=5"
     },
     {
       "title": "Kurd movies ",
@@ -1612,10 +1182,32 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17661283.png?v=2"
     },
     {
+      "title": "Niroj HD",
+      "name": "Niroj HD",
+      "stream_url": "https://iptv-link.short.gy/Niroj_HD.m3u8",
+      "url": "https://iptv-link.short.gy/Niroj_HD.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17702036.png?v=13"
+    },
+    {
+      "title": "DEVER TV",
+      "name": "DEVER TV",
+      "stream_url": "http://udvwmxiv.qvpng.com:80/live/XXHL6MRP/8AF95M75/98897.ts",
+      "url": "http://udvwmxiv.qvpng.com:80/live/XXHL6MRP/8AF95M75/98897.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17922672.png?v=1"
+    },
+    {
       "title": "Duhok sport ",
       "name": "Duhok sport ",
-      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/602828.ts",
-      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/602828.ts",
+      "stream_url": "http://rahmmax.org:2052/live/22329846500924/17827457219570/602828.ts",
+      "url": "http://rahmmax.org:2052/live/22329846500924/17827457219570/602828.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "SmartIPTV",
@@ -1625,8 +1217,8 @@
     {
       "title": "ZAXO SPORT ",
       "name": "ZAXO SPORT ",
-      "stream_url": "http://183.giatvcdn.com/giatv/giatv-stv/Zaxosport/playlist.m3u8",
-      "url": "http://183.giatvcdn.com/giatv/giatv-stv/Zaxosport/playlist.m3u8",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/427838.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/427838.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1669,8 +1261,8 @@
     {
       "title": "NRT-SPORT ",
       "name": "NRT-SPORT ",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601396.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601396.ts",
+      "stream_url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
+      "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1680,8 +1272,8 @@
     {
       "title": "AVA SPORT",
       "name": "AVA SPORT",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601394.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601394.ts",
+      "stream_url": "http://rahmmax.org:2052/live/29938654291415/49071921116498/601394.ts",
+      "url": "http://rahmmax.org:2052/live/29938654291415/49071921116498/601394.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1779,8 +1371,8 @@
     {
       "title": "Bein sport 1 4k",
       "name": "Bein sport 1 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677021.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677021.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677057.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677057.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1790,8 +1382,8 @@
     {
       "title": "Bein sport 2 4k",
       "name": "Bein sport 2 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677022.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677022.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677058.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677058.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1801,8 +1393,8 @@
     {
       "title": "Bein sport 3 4k",
       "name": "Bein sport 3 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677023.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677023.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677059.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677059.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1812,8 +1404,8 @@
     {
       "title": "Bein sport 4 4k",
       "name": "Bein sport 4 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677024.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677024.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677060.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677060.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1823,8 +1415,8 @@
     {
       "title": "Bein sport 5 4k",
       "name": "Bein sport 5 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677025.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677025.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677061.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677061.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1834,8 +1426,8 @@
     {
       "title": "Bein sport 6 4k",
       "name": "Bein sport 6 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677026.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677026.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677062.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677062.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1845,8 +1437,8 @@
     {
       "title": "Bein sport 7 4k",
       "name": "Bein sport 7 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677027.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677027.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677063.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677063.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1856,8 +1448,8 @@
     {
       "title": "Bein sport 8 4k",
       "name": "Bein sport 8 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677028.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677028.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677064.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677064.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1867,125 +1459,15 @@
     {
       "title": "Bein sport 9 4k",
       "name": "Bein sport 9 4k",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677029.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/677029.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677065.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/677065.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
       "category": "وەرزش Sport",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXZSjjtIKo4xhUvAAf_ZbZHcKIrCU_xs5MhZlnP8SYPg&s"
     },
-    {
-      "title": "Bein sport ",
-      "name": "Bein sport ",
-      "stream_url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-      "url": "https://cp11.adabmedia.com/hls2/bein1.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqZQCgNSnlzRdObB_M6dNRF-8GsUTGiQGr-VWk47uKFg&s"
-    },
-    {
-      "title": "Bin sport 1 SD",
-      "name": "Bin sport 1 SD",
-      "stream_url": "http://bein1.houdatv.workers.dev/live.m3u8?key=68452",
-      "url": "http://bein1.houdatv.workers.dev/live.m3u8?key=68452",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 2 SD",
-      "name": "Bin sport 2 SD",
-      "stream_url": "http://bein2.houdatv.workers.dev/live.m3u8?key=68452",
-      "url": "http://bein2.houdatv.workers.dev/live.m3u8?key=68452",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 3 SD",
-      "name": "Bin sport 3 SD",
-      "stream_url": "http://h54.cloudarven.buzz/live/645587700/index.m3u8?t=9y3yUWRRkHUzhU_8xL2zQg&e=1794870606",
-      "url": "http://h54.cloudarven.buzz/live/645587700/index.m3u8?t=9y3yUWRRkHUzhU_8xL2zQg&e=1794870606",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 4 SD",
-      "name": "Bin sport 4 SD",
-      "stream_url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652375?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652375?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 5 SD",
-      "name": "Bin sport 5 SD",
-      "stream_url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652376?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652376?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 6 SD",
-      "name": "Bin sport 6 SD",
-      "stream_url": "http://172.110.220.239/8zpo3GsVY7/beneficial2concern/652377?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "url": "http://172.110.220.239/8zpo3GsVY7/beneficial2concern/652377?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 7 SD",
-      "name": "Bin sport 7 SD",
-      "stream_url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652378?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652378?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 8 SD",
-      "name": "Bin sport 8 SD",
-      "stream_url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652379?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652379?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
-      "title": "Bin sport 9 SD",
-      "name": "Bin sport 9 SD",
-      "stream_url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652380?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "url": "http://194.76.0.163/8zpo3GsVY7/beneficial2concern/652380?token=ShJdY2ZmQQNHCmMZCDZXUh9GSHAWGFMD.ZDsGQVN.WGBFNX013GR9YV1QbGBp0QE9SWmpcXlQXXlUHWlcbRxFACmcDY1tXEVkbVAoAAQJUFxUbRFldAxdeUAdaVAFcUwcHAhwWQlpXQQMLTFhUG0FQQU1VQl4HWTsFVBQLVABGCVxEXFgeEVwNZgFcWVlZBxcDGwESHERcFxETWAxCCQgfEFNZQEBSRwYbX1dBVFtPF1pWRV5EFExGWxMmJxVJRlZKRVVaQVpcDRtfG0BLFU8XUEpvQlUVQRYEUA8HRUdeEQITHBZfUks8WgpXWl1UF1xWV0MSCkQERk0TDw1ZDBBcQG5AXVYRCQ1MCVVJ",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17724946.png?v=3"
-    },
-    {
+       {
       "title": "Bin sport 1 HD",
       "name": "Bin sport 1 HD",
       "stream_url": "http://app.site2026.top/mobile/PAXHsPp6Y67_HPB_kHd-xQ/1788634802/1788634541/0/bein101.m3u8",
@@ -2096,10 +1578,21 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiQ8JjcTxP0EouvPI9L62EyBOaV4nu_3A_E5qUp-2acg&s=10"
     },
     {
+      "title": "Alwan sport 1 HD [Server 2]",
+      "name": "Alwan sport 1 HD [Server 2]",
+      "stream_url": "http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=402388&extension=m3u8",
+      "url": "http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=402388&extension=m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://www.newsroom.info/Upload/libfiles/35/1/932.jpeg"
+    },
+    {
       "title": "Alwan sport 2",
       "name": "Alwan sport 2",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649703.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649703.ts",
+      "stream_url": "http://rahmmax.org:2052/live/29938654291415/49071921116498/649690.ts",
+      "url": "http://rahmmax.org:2052/live/29938654291415/49071921116498/649690.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -2109,8 +1602,8 @@
     {
       "title": "Alwan sport 3",
       "name": "Alwan sport 3",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649704.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649704.ts",
+      "stream_url": "http://rahmmax.org:2052/live/88577072662804/15518509928643/649691.ts",
+      "url": "http://rahmmax.org:2052/live/88577072662804/15518509928643/649691.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -2120,8 +1613,8 @@
     {
       "title": "Alwan sport 4",
       "name": "Alwan sport 4",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649705.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649705.ts",
+      "stream_url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181669.ts",
+      "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181669.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -2131,8 +1624,8 @@
     {
       "title": "Alwan sport 5",
       "name": "Alwan sport 5",
-      "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649706.ts",
-      "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/649706.ts",
+      "stream_url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181672.ts",
+      "url": "http://pro.prince4k.com:7355/live/YY5BOOMKSPOH779@KK/LICS7Y98CSILSCIJCC/181672.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -2184,50 +1677,6 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAFxntYYOrEwTCsIqtkH_7BLKjWUcs-UhcYmo1rg4xNw&s=10"
     },
     {
-      "title": "STARZ PLAY 1",
-      "name": "STARZ PLAY 1",
-      "stream_url": "http://go8knm.optikl.ink/out/v1/eee188845e9543699fd24e5a9890c6e2/index.mpd?|drmScheme=clearkey&drmLicense=b253c726c24c7c94a3ddf9b1907e2c76:097963d6ad73c3d712a104981de0ed42",
-      "url": "http://go8knm.optikl.ink/out/v1/eee188845e9543699fd24e5a9890c6e2/index.mpd?|drmScheme=clearkey&drmLicense=b253c726c24c7c94a3ddf9b1907e2c76:097963d6ad73c3d712a104981de0ed42",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPyZl5vPjNB-alkSeC9KwMZuFxOFOGwYDFKg"
-    },
-    {
-      "title": "STARZ PLAY 2",
-      "name": "STARZ PLAY 2",
-      "stream_url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/ADSP2/wv-pr/manifest.mpd?|drmScheme=clearkey&drmLicense=efca93272b9d34f5cf9d8598f43be5ea:55e5fe489e9c18f6c979c3126d4bcfed",
-      "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/ADSP2/wv-pr/manifest.mpd?|drmScheme=clearkey&drmLicense=efca93272b9d34f5cf9d8598f43be5ea:55e5fe489e9c18f6c979c3126d4bcfed",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPyZl5vPjNB-alkSeC9KwMZuFxOFOGwYDFKg"
-    },
-    {
-      "title": "STARZ PLAY 3",
-      "name": "STARZ PLAY 3",
-      "stream_url": "http://go8knm.optikl.ink/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd?|drmScheme=clearkey&drmLicense=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13",
-      "url": "http://go8knm.optikl.ink/out/v1/95528122fa434bcd948c9ed2e7afabee/index.mpd?|drmScheme=clearkey&drmLicense=117c29396ec6fd295880013241a466e1:3dfb883251884e66d784111877c44b13",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPyZl5vPjNB-alkSeC9KwMZuFxOFOGwYDFKg"
-    },
-    {
-      "title": "Alrabiaa",
-      "name": "Alrabiaa",
-      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/97086.ts",
-      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/97086.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRreZEXWZSbFmCDdkRsRLKkonbTQiLOG7Od13V2sDSVzw&s"
-    },
-    {
       "title": "شاهد sport 1",
       "name": "شاهد sport 1",
       "stream_url": "http://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd?|drmScheme=clearkey&drmLicense=ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9",
@@ -2250,28 +1699,6 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17929425.png?v=4"
     },
     {
-      "title": "THAMANIYA 1",
-      "name": "THAMANIYA 1",
-      "stream_url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd?|drmScheme=clearkey&drmLicense=714c789c76686632652eefc19f18c3db:962cee49ee9422b44a6c60a7999854ad",
-      "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT1/wv-pr/manifest.mpd?|drmScheme=clearkey&drmLicense=714c789c76686632652eefc19f18c3db:962cee49ee9422b44a6c60a7999854ad",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "com.nesr/1.3 (Linux;Android 16) AndroidXMedia3/1.1.1",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgheq4ql1JPwPJCcqYaXBT9QS9OdgIRdd177laWnVrQ&s"
-    },
-    {
-      "title": "THAMANIYA 2",
-      "name": "THAMANIYA 2",
-      "stream_url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd5934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=97e293d59ed72db87f12fe7075d8bb4c:c633955e4477ed5acbae68a2b0f1d216",
-      "url": "https://scccrwb-live.cdn.intigral-ott.net/bpk-tv/STCT2/wv-pr/manifest.mpd5934f3a8de4358e69eab86c/cenc.mpd?|drmScheme=clearkey&drmLicense=97e293d59ed72db87f12fe7075d8bb4c:c633955e4477ed5acbae68a2b0f1d216",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrgheq4ql1JPwPJCcqYaXBT9QS9OdgIRdd177laWnVrQ&s"
-    },
-    {
       "title": "NRT-SPORT [Server 2]",
       "name": "NRT-SPORT [Server 2]",
       "stream_url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
@@ -2281,17 +1708,6 @@
       "user_agent": "",
       "category": "وەرزش Sport",
       "logo": "https://safiafamily.com/uploads/family/kurdish_sport/NRT_SPORT.png"
-    },
-    {
-      "title": "Alwan sport 1 HD [Server 2]",
-      "name": "Alwan sport 1 HD [Server 2]",
-      "stream_url": "http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=402388&extension=m3u8",
-      "url": "http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=402388&extension=m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.newsroom.info/Upload/libfiles/35/1/932.jpeg"
     },
     {
       "title": "ALWAN SPORT 5 SD",
@@ -2305,17 +1721,6 @@
       "logo": "https://www.newsroom.info/Upload/libfiles/35/1/932.jpeg"
     },
     {
-      "title": "30A Golf Kingdom (720p)",
-      "name": "30A Golf Kingdom (720p)",
-      "stream_url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
-      "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/Lv53nh4.png"
-    },
-    {
       "title": "A Spor SD (1080p)",
       "name": "A Spor SD (1080p)",
       "stream_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
@@ -2325,61 +1730,6 @@
       "user_agent": "",
       "category": "وەرزش Sport",
       "logo": "https://i.imgur.com/ZhkZzLf.png"
-    },
-    {
-      "title": "ACC Digital Network (1080p)",
-      "name": "ACC Digital Network (1080p)",
-      "stream_url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
-      "url": "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/V6Kaqha.png"
-    },
-    {
-      "title": "ACI Sport TV SD (1080p)",
-      "name": "ACI Sport TV SD (1080p)",
-      "stream_url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
-      "url": "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/U8cHMOt.png"
-    },
-    {
-      "title": "ACL Cornhole TV (1080p)",
-      "name": "ACL Cornhole TV (1080p)",
-      "stream_url": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
-      "url": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/lBIq2ZD.png"
-    },
-    {
-      "title": "American Ninja Warrior (1080p)",
-      "name": "American Ninja Warrior (1080p)",
-      "stream_url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior",
-      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792421696158.png"
-    },
-    {
-      "title": "Arena Sport 1",
-      "name": "Arena Sport 1",
-      "stream_url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
-      "url": "http://88.212.15.50/live/test_arenasport/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/2qf67zW.png"
     },
     {
       "title": "beIN Sports English 1 (576p)",
@@ -2413,327 +1763,7 @@
       "user_agent": "",
       "category": "وەرزش Sport",
       "logo": "https://i.imgur.com/V562tpO.png"
-    },
-    {
-      "title": "CBS Sports Golazo Network (720p)",
-      "name": "CBS Sports Golazo Network (720p)",
-      "stream_url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
-      "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/eMjutHS.png"
-    },
-    {
-      "title": "CBS Sports HQ (720p)",
-      "name": "CBS Sports HQ (720p)",
-      "stream_url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
-      "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/q8BENJg.png"
-    },
-    {
-      "title": "CCTV-5+ (1080p)",
-      "name": "CCTV-5+ (1080p)",
-      "stream_url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
-      "url": "https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/OK8mdJV.png"
-    },
-    {
-      "title": "CCTV-Billiards (1080p)",
-      "name": "CCTV-Billiards (1080p)",
-      "stream_url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/WK3keM9.png"
-    },
-    {
-      "title": "CCTV-Golf & Tennis (1080p)",
-      "name": "CCTV-Golf & Tennis (1080p)",
-      "stream_url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/iqJJTmH.png"
-    },
-    {
-      "title": "Claro Sports (1080p)",
-      "name": "Claro Sports (1080p)",
-      "stream_url": "http://45.171.64.30:6060/play/a00w/index.m3u8",
-      "url": "http://45.171.64.30:6060/play/a00w/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/n0kd17r.png"
-    },
-    {
-      "title": "Cricket Gold (1080p)",
-      "name": "Cricket Gold (1080p)",
-      "stream_url": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8",
-      "url": "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://resources.cricket-australia.pulselive.com/cricket-australia/photo/2025/07/25/836eddae-4329-4542-ad17-dcd37e9d951a/Cricket-Gold-1920x1080_noBG.png"
-    },
-    {
-      "title": "DAZN Combat (684p)",
-      "name": "DAZN Combat (684p)",
-      "stream_url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
-      "url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png"
-    },
-    {
-      "title": "DAZN Darts x Pluto TV",
-      "name": "DAZN Darts x Pluto TV",
-      "stream_url": "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8",
-      "url": "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png"
-    },
-    {
-      "title": "DAZN Heldinnen x Pluto TV",
-      "name": "DAZN Heldinnen x Pluto TV",
-      "stream_url": "https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8",
-      "url": "https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.pluto.tv/channels/64afe50c5dc16600087f3227/colorLogoPNG.png"
-    },
-    {
-      "title": "DD Sports (1080p)",
-      "name": "DD Sports (1080p)",
-      "stream_url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
-      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540"
-    },
-    {
-      "title": "DD Sports HD (1080p)",
-      "name": "DD Sports HD (1080p)",
-      "stream_url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
-      "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540"
-    },
-    {
-      "title": "DraftKings Network (1080p)",
-      "name": "DraftKings Network (1080p)",
-      "stream_url": "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8",
-      "url": "https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-4530-a277-65ae3a1720c8-zype/live.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/SFYhgrt.png"
-    },
-    {
-      "title": "Equidia (1080p)",
-      "name": "Equidia (1080p)",
-      "stream_url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
-      "url": "https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/equidia/live2.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/QPpbRcZ.png"
-    },
-    {
-      "title": "ESPN (Brazil) (1080p)",
-      "name": "ESPN (Brazil) (1080p)",
-      "stream_url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
-      "url": "http://181.78.197.59:8000/play/a07z/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png"
-    },
-    {
-      "title": "ESPN (United States) HD (720p)",
-      "name": "ESPN (United States) HD (720p)",
-      "stream_url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png"
-    },
-    {
-      "title": "ESPN 2 HD (720p)",
-      "name": "ESPN 2 HD (720p)",
-      "stream_url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/00tsvjE.png"
-    },
-    {
-      "title": "ESPN 2 Latin America Colombia (1080p)",
-      "name": "ESPN 2 Latin America Colombia (1080p)",
-      "stream_url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
-      "url": "http://38.211.118.56:50002/play/a0fa/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png"
-    },
-    {
-      "title": "ESPN 5 Latin America (1080p)",
-      "name": "ESPN 5 Latin America (1080p)",
-      "stream_url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
-      "url": "http://181.78.12.119:16123/play/ch19/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png"
-    },
-    {
-      "title": "ESPN Latin America Colombia (1080p)",
-      "name": "ESPN Latin America Colombia (1080p)",
-      "stream_url": "http://181.78.211.244:8005/play/a08q/index.m3u8",
-      "url": "http://181.78.211.244:8005/play/a08q/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png"
-    },
-    {
-      "title": "ESPN8: The Ocho (1080p)",
-      "name": "ESPN8: The Ocho (1080p)",
-      "stream_url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
-      "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png"
-    },
-    {
-      "title": "ESPNU HD (720p)",
-      "name": "ESPNU HD (720p)",
-      "stream_url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
-      "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/HiBrysh.png"
-    },
-    {
-      "title": "Eurosport 1 (1080p)",
-      "name": "Eurosport 1 (1080p)",
-      "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/olQJgm7.png"
-    },
-    {
-      "title": "Eurosport 1 Czechia",
-      "name": "Eurosport 1 Czechia",
-      "stream_url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8",
-      "url": "http://88.212.7.14/live/test_esp1_hevc_tizen/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/olQJgm7.png"
-    },
-    {
-      "title": "Eurosport 1 Russia (1080p)",
-      "name": "Eurosport 1 Russia (1080p)",
-      "stream_url": "https://s7.iptv-24.net/1439/playlist.m3u8",
-      "url": "https://s7.iptv-24.net/1439/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/olQJgm7.png"
-    },
-    {
-      "title": "Eurosport 2 Czechia",
-      "name": "Eurosport 2 Czechia",
-      "stream_url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8",
-      "url": "http://88.212.7.14/live/test_esp2_hevc_tizen/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/f56dHgR.png"
-    },
-    {
-      "title": "Eurosport 2 Germany",
-      "name": "Eurosport 2 Germany",
-      "stream_url": "http://46.244.99.71:8181/stream/74/index.m3u8",
-      "url": "http://46.244.99.71:8181/stream/74/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/f56dHgR.png"
-    },
-    {
-      "title": "Eurosport 2 Hungary",
-      "name": "Eurosport 2 Hungary",
-      "stream_url": "http://88.212.7.14/live/esp2_hun/index.m3u8",
-      "url": "http://88.212.7.14/live/esp2_hun/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/f56dHgR.png"
-    },
-    {
-      "title": "Eurosport 2 Russia (1080p)",
-      "name": "Eurosport 2 Russia (1080p)",
-      "stream_url": "https://s7.iptv-24.net/1452/playlist.m3u8",
-      "url": "https://s7.iptv-24.net/1452/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/f56dHgR.png"
-    },
-    {
+    },    {
       "title": "Eurosport 4K Czechia",
       "name": "Eurosport 4K Czechia",
       "stream_url": "http://88.212.15.50/live/esp_4k_atk/playlist.m3u8",
@@ -2767,402 +1797,6 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png"
     },
     {
-      "title": "FightBox (720p)",
-      "name": "FightBox (720p)",
-      "stream_url": "https://webtvstream.bhtelecom.ba/fightbox.m3u8",
-      "url": "https://webtvstream.bhtelecom.ba/fightbox.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/mRsnztA.png"
-    },
-    {
-      "title": "FightBox HD",
-      "name": "FightBox HD",
-      "stream_url": "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
-      "url": "https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/mRsnztA.png"
-    },
-    {
-      "title": "FightBox Poland (576i)",
-      "name": "FightBox Poland (576i)",
-      "stream_url": "http://92.114.85.87:8003/play/a00b/index.m3u8",
-      "url": "http://92.114.85.87:8003/play/a00b/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/mRsnztA.png"
-    },
-    {
-      "title": "FloHockey (1080p)",
-      "name": "FloHockey (1080p)",
-      "stream_url": "https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8",
-      "url": "https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/flohockey-white.png"
-    },
-    {
-      "title": "FloRacing (1080p)",
-      "name": "FloRacing (1080p)",
-      "stream_url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8",
-      "url": "https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/floracing-white.png"
-    },
-    {
-      "title": "FOX (1080p)",
-      "name": "FOX (1080p)",
-      "stream_url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
-      "url": "http://186.33.57.100:8000/play/a1t9/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
-    },
-    {
-      "title": "FOX Central (1080p)",
-      "name": "FOX Central (1080p)",
-      "stream_url": "http://181.78.106.127:5000/play/a009/index.m3u8",
-      "url": "http://181.78.106.127:5000/play/a009/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
-    },
-    {
-      "title": "FOX Central ElSalvador (1080p)",
-      "name": "FOX Central ElSalvador (1080p)",
-      "stream_url": "http://186.33.57.100:8000/play/a2po/index.m3u8",
-      "url": "http://186.33.57.100:8000/play/a2po/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
-    },
-    {
-      "title": "FOX Central Guatemala (1080p)",
-      "name": "FOX Central Guatemala (1080p)",
-      "stream_url": "http://186.33.57.100:8000/play/a2on/index.m3u8",
-      "url": "http://186.33.57.100:8000/play/a2on/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
-    },
-    {
-      "title": "FOX Central Nicaragua (1080p)",
-      "name": "FOX Central Nicaragua (1080p)",
-      "stream_url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
-      "url": "http://186.33.57.100:8000/play/a2r5/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
-    },
-    {
-      "title": "Fox Sports HD",
-      "name": "Fox Sports HD",
-      "stream_url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
-      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png"
-    },
-    {
-      "title": "Fubo Sports Network (1080p)",
-      "name": "Fubo Sports Network (1080p)",
-      "stream_url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8",
-      "url": "https://dnf08l6u6uxnz.cloudfront.net/master.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/qFNRJLb.png"
-    },
-    {
-      "title": "Fubo Sports Network HD (1080p)",
-      "name": "Fubo Sports Network HD (1080p)",
-      "stream_url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
-      "url": "http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/qFNRJLb.png"
-    },
-    {
-      "title": "FUEL TV AU (1080p)",
-      "name": "FUEL TV AU (1080p)",
-      "stream_url": "https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8",
-      "url": "https://amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv/playlist/amg01074-fueltv-fueltvau-samsungau/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/I8mviBy.png"
-    },
-    {
-      "title": "Glory Kickboxing Poland (720p)",
-      "name": "Glory Kickboxing Poland (720p)",
-      "stream_url": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8",
-      "url": "https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/tS7Ub7i.png"
-    },
-    {
-      "title": "Golf + (1080p) [Geo-blocked]",
-      "name": "Golf + (1080p) [Geo-blocked]",
-      "stream_url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
-      "url": "http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/WHnddkg.png"
-    },
-    {
-      "title": "Golf Channel (Czech Republic)",
-      "name": "Golf Channel (Czech Republic)",
-      "stream_url": "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8",
-      "url": "https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://www.sms.cz/kategorie/televize/bmp/loga/velka/golfchannel.png"
-    },
-    {
-      "title": "Golf Channel Latin America (1080p)",
-      "name": "Golf Channel Latin America (1080p)",
-      "stream_url": "http://15.204.246.24:8080/GolfChannelHD/index.m3u8",
-      "url": "http://15.204.246.24:8080/GolfChannelHD/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Golf_Channel_Logo_2018.png/960px-Golf_Channel_Logo_2018.png"
-    },
-    {
-      "title": "Inter TV (Italy) (1080p)",
-      "name": "Inter TV (Italy) (1080p)",
-      "stream_url": "https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8",
-      "url": "https://d3k8wzt41aflvx.cloudfront.net/INTERTV/Live.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/FUTqh2L.png"
-    },
-    {
-      "title": "L'Equipe (1080p)",
-      "name": "L'Equipe (1080p)",
-      "stream_url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
-      "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/t35zhM9.png"
-    },
-    {
-      "title": "Lazio Style Channel HD (720p)",
-      "name": "Lazio Style Channel HD (720p)",
-      "stream_url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "url": "https://distribution.sportitalialive.it/origin/laziostyle_abr/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/vDB8HFq.png"
-    },
-    {
-      "title": "MadeinBO TV (1080p)",
-      "name": "MadeinBO TV (1080p)",
-      "stream_url": "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8",
-      "url": "https://srvx1.selftv.video/dmchannel/live/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/47X44DD.png"
-    },
-    {
-      "title": "Match! Premier (576p)",
-      "name": "Match! Premier (576p)",
-      "stream_url": "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8",
-      "url": "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/GQPyHYK.png"
-    },
-    {
-      "title": "Match4 (1080p)",
-      "name": "Match4 (1080p)",
-      "stream_url": "http://141.94.193.53/Match4_HD/index.m3u8",
-      "url": "http://141.94.193.53/Match4_HD/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006"
-    },
-    {
-      "title": "MLB (720p)",
-      "name": "MLB (720p)",
-      "stream_url": "https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8",
-      "url": "https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/ym3su2J.png"
-    },
-    {
-      "title": "Monster Jam (1080p)",
-      "name": "Monster Jam (1080p)",
-      "stream_url": "https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8",
-      "url": "https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://provider-static.plex.tv/epg/cms/production/23824964-562b-4498-9eaa-d6262cb7e0c3/Monster_Jam_Logo_on_Transparent_1500x1000_Casey_Murawski.png"
-    },
-    {
-      "title": "NBA AntenaPlay (576p)",
-      "name": "NBA AntenaPlay (576p)",
-      "stream_url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8",
-      "url": "https://stream1.antenaplay.ro/promo/nba-meci/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://assets.antenaplay.ro/2024/10/25/HmBMStln2f1qwN0tAXpG.png"
-    },
-    {
-      "title": "NBA TV (720p)",
-      "name": "NBA TV (720p)",
-      "stream_url": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png"
-    },
-    {
-      "title": "NBC Sports NOW (1080p)",
-      "name": "NBC Sports NOW (1080p)",
-      "stream_url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008",
-      "url": "https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/EzNf2Yx.png"
-    },
-    {
-      "title": "NFL Channel (720p)",
-      "name": "NFL Channel (720p)",
-      "stream_url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
-      "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/mPGtwAP.png"
-    },
-    {
-      "title": "NHL Network (1080p)",
-      "name": "NHL Network (1080p)",
-      "stream_url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
-      "url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/UNZ8bef.png"
-    },
-    {
-      "title": "NHRA TV (1080p)",
-      "name": "NHRA TV (1080p)",
-      "stream_url": "https://d265y4sk8257lt.cloudfront.net/nh.m3u8",
-      "url": "https://d265y4sk8257lt.cloudfront.net/nh.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/jZgcm4k.png"
-    },
-    {
-      "title": "ON Golf (1080p)",
-      "name": "ON Golf (1080p)",
-      "stream_url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel",
-      "url": "https://vmttv.dpdns.org/tv360/?id=vtvcab-23-golf-channel",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://raw.githubusercontent.com/HaNoiIPTV/HaNoiIPTV.m3u/refs/heads/master/ON%20Golf.png"
-    },
-    {
-      "title": "Pac-12 Insider (1080p)",
-      "name": "Pac-12 Insider (1080p)",
-      "stream_url": "https://pac12-firetv.amagi.tv/playlist.m3u8",
-      "url": "https://pac12-firetv.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/736QREy.png"
-    },
-    {
-      "title": "PGA Tour (1080p)",
-      "name": "PGA Tour (1080p)",
-      "stream_url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8",
-      "url": "https://d11k1mnrgfposz.cloudfront.net/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/J0TY9dG.png"
-    },
-    {
-      "title": "Racer Select (1080p)",
-      "name": "Racer Select (1080p)",
-      "stream_url": "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8",
-      "url": "https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/CurtYvn.png"
-    },
-    {
       "title": "Rally TV (1080p)",
       "name": "Rally TV (1080p)",
       "stream_url": "https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8",
@@ -3185,237 +1819,6 @@
       "logo": "https://i.imgur.com/5pMo7dL.png"
     },
     {
-      "title": "Red Bull TV AU (1080p)",
-      "name": "Red Bull TV AU (1080p)",
-      "stream_url": "https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8",
-      "url": "https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
-    },
-    {
-      "title": "Red Bull TV BR (1080p)",
-      "name": "Red Bull TV BR (1080p)",
-      "stream_url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
-      "url": "https://d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1026-WORBBRPTFAST-WHALETVPLUS/1026/hls/master/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
-    },
-    {
-      "title": "Red Bull TV DE (1080p)",
-      "name": "Red Bull TV DE (1080p)",
-      "stream_url": "https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8",
-      "url": "https://46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-582-WORBDACHDEFAST-WHALETVPLUS/582/whaletvplus/hls/master/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
-    },
-    {
-      "title": "Red Bull TV ES (1080p)",
-      "name": "Red Bull TV ES (1080p)",
-      "stream_url": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8",
-      "url": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
-    },
-    {
-      "title": "Sportitalia Solocalcio (1080p)",
-      "name": "Sportitalia Solocalcio (1080p)",
-      "stream_url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "url": "https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/hu56Ya5.png"
-    },
-    {
-      "title": "Sports First TV (1080p)",
-      "name": "Sports First TV (1080p)",
-      "stream_url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
-      "url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/Vxnwrjm.png"
-    },
-    {
-      "title": "SportsGrid (1080p)",
-      "name": "SportsGrid (1080p)",
-      "stream_url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8",
-      "url": "https://sportsgrid-tribal.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/ulGKX30.png"
-    },
-    {
-      "title": "Stadium (1080p)",
-      "name": "Stadium (1080p)",
-      "stream_url": "https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8",
-      "url": "https://wurl120sports.global.transmit.live/hls/6865b0ce3b41686108809e5a/v1/stadium_gracenote/vizio_us/latest/main/hls/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/SnZOiER.png"
-    },
-    {
-      "title": "Star Sports Khel (1080p)",
-      "name": "Star Sports Khel (1080p)",
-      "stream_url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
-      "url": "http://103.175.73.12:8080/live/151/151_0.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_KHEL/images/LOGO_HD/LOGO_HD_image.png"
-    },
-    {
-      "title": "Strongman Champions League (1080p)",
-      "name": "Strongman Champions League (1080p)",
-      "stream_url": "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8",
-      "url": "https://rightsboosterltd-scl-1-us.xumo.wurl.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/30ccc088-dca7-4458-ad5a-328fef06e1ca-width200-quality90.png"
-    },
-    {
-      "title": "Swerve Combat (1080p)",
-      "name": "Swerve Combat (1080p)",
-      "stream_url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8",
-      "url": "https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/eFZh7aG.png"
-    },
-    {
-      "title": "talkSPORT (1080p)",
-      "name": "talkSPORT (1080p)",
-      "stream_url": "https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8",
-      "url": "https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png"
-    },
-    {
-      "title": "Tennis Channel (1080p)",
-      "name": "Tennis Channel (1080p)",
-      "stream_url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
-      "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/tsljAnY.png"
-    },
-    {
-      "title": "TNT Sports (Argentina)",
-      "name": "TNT Sports (Argentina)",
-      "stream_url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
-      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png"
-    },
-    {
-      "title": "Trace Sport Stars (1080p)",
-      "name": "Trace Sport Stars (1080p)",
-      "stream_url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
-      "url": "https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/FabFP5A.png"
-    },
-    {
-      "title": "TSN The Ocho (1080p)",
-      "name": "TSN The Ocho (1080p)",
-      "stream_url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8",
-      "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png"
-    },
-    {
-      "title": "TVS Boxing (360p)",
-      "name": "TVS Boxing (360p)",
-      "stream_url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8",
-      "url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/30ZoF75.png"
-    },
-    {
-      "title": "TyC Sports (1080p)",
-      "name": "TyC Sports (1080p)",
-      "stream_url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
-      "url": "https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png"
-    },
-    {
-      "title": "Unbeaten (1080p)",
-      "name": "Unbeaten (1080p)",
-      "stream_url": "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8",
-      "url": "https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/LmkNt3v.png"
-    },
-    {
-      "title": "Vinx TV (1080p)",
-      "name": "Vinx TV (1080p)",
-      "stream_url": "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8",
-      "url": "https://live.enfoque.media:5443/live/streams/vinxtv.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://i.imgur.com/6EGV2eo.png"
-    },
-    {
-      "title": "Willow Sports (1080p)",
-      "name": "Willow Sports (1080p)",
-      "stream_url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8",
-      "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png"
-    },
-    {
       "title": "Barin documentary",
       "name": "Barin documentary",
       "stream_url": "http://87.98.145.107/edge/streambarin-doc/chunks.m3u8?type=live",
@@ -3425,28 +1828,6 @@
       "user_agent": "",
       "category": "Documentary",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUd9kvDMlFH6nBxJQPLsai4UgOa7HdgzcOPgqyCW1_wljkjXbTrv2M2cvZ&s=10"
-    },
-    {
-      "title": "RENG  DOCUMENTARY ",
-      "name": "RENG  DOCUMENTARY ",
-      "stream_url": "http://snap-arabi.vip/live/Sherifff2/68Tt4iNch2xc84/355012.ts",
-      "url": "http://snap-arabi.vip/live/Sherifff2/68Tt4iNch2xc84/355012.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737559.png?v=3"
-    },
-    {
-      "title": "MMN Documentary",
-      "name": "MMN Documentary",
-      "stream_url": "http://mmn.mypsx.net:1935/live/mmnhddocumentary/playlist.m3u8",
-      "url": "http://mmn.mypsx.net:1935/live/mmnhddocumentary/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17804151.png?v=5"
     },
     {
       "title": "الجزيره وثايقيه",
@@ -3537,17 +1918,6 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17785267.png?v=2"
     },
     {
-      "title": "DATELINE",
-      "name": "DATELINE",
-      "stream_url": "http://dz59iptwz5rxs.cloudfront.net/live/master_5.m3u8",
-      "url": "http://dz59iptwz5rxs.cloudfront.net/live/master_5.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17785268.png?v=2"
-    },
-    {
       "title": "Authentic travel",
       "name": "Authentic travel",
       "stream_url": "http://autentic-autentictravel-1-gb.lg.wurl.tv/playlist.m3u8",
@@ -3603,17 +1973,6 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17902631.png?v=1"
     },
     {
-      "title": "Native tv",
-      "name": "Native tv",
-      "stream_url": "http://nativetv.zemmedya.online/hls/yayin/index.m3u8",
-      "url": "http://nativetv.zemmedya.online/hls/yayin/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": ""
-    },
-    {
       "title": "Adventure Earth (1080p)",
       "name": "Adventure Earth (1080p)",
       "stream_url": "https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8",
@@ -3645,28 +2004,6 @@
       "user_agent": "",
       "category": "Documentary",
       "logo": "https://i.imgur.com/Czxi7yk.png"
-    },
-    {
-      "title": "Autentic History (1080p)",
-      "name": "Autentic History (1080p)",
-      "stream_url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8",
-      "url": "https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/autentichistory_white.png"
-    },
-    {
-      "title": "Backstage (1080p)",
-      "name": "Backstage (1080p)",
-      "stream_url": "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8",
-      "url": "https://d2ah48mnofquik.cloudfront.net/Backstage.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/qcTNvNU.png"
     },
     {
       "title": "BBC Earth Czechia",
@@ -3711,140 +2048,7 @@
       "user_agent": "",
       "category": "Documentary",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png"
-    },
-    {
-      "title": "Bloomberg Originals SD (1080p)",
-      "name": "Bloomberg Originals SD (1080p)",
-      "stream_url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8",
-      "url": "https://86fdc85a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfQmxvb21iZXJnT3JpZ2luYWxzX0hMUw/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png"
-    },
-    {
-      "title": "CCTV-9 (576i)",
-      "name": "CCTV-9 (576i)",
-      "stream_url": "https://xykt-fix.github.io/Y77.m3u8",
-      "url": "https://xykt-fix.github.io/Y77.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/3tivvMm.png"
-    },
-    {
-      "title": "CCTV-Weapon & Technology (1080p)",
-      "name": "CCTV-Weapon & Technology (1080p)",
-      "stream_url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/QlF96eS.png"
-    },
-    {
-      "title": "CGTN Documentary (1080p)",
-      "name": "CGTN Documentary (1080p)",
-      "stream_url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
-      "url": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/JHv0WxM.png"
-    },
-    {
-      "title": "Court TV (1080p)",
-      "name": "Court TV (1080p)",
-      "stream_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
-      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/jOKA735.png"
-    },
-    {
-      "title": "Crime 360 (1080p)",
-      "name": "Crime 360 (1080p)",
-      "stream_url": "https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8",
-      "url": "https://f82e592c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQ3JpbWUzNjBfSExT/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/IjtaG1m.png"
-    },
-    {
-      "title": "History (Czech Republic)",
-      "name": "History (Czech Republic)",
-      "stream_url": "http://88.212.15.50/live/test_history/playlist.m3u8",
-      "url": "http://88.212.15.50/live/test_history/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"
-    },
-    {
-      "title": "History (Hungary)",
-      "name": "History (Hungary)",
-      "stream_url": "http://88.212.7.14/live/history_hun/index.m3u8",
-      "url": "http://88.212.7.14/live/history_hun/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/OWIK7FJ.png"
-    },
-    {
-      "title": "History (Poland) (576i)",
-      "name": "History (Poland) (576i)",
-      "stream_url": "http://92.114.85.87:8015/play/a00c/index.m3u8",
-      "url": "http://92.114.85.87:8015/play/a00c/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"
-    },
-    {
-      "title": "History (Romania) (576i)",
-      "name": "History (Romania) (576i)",
-      "stream_url": "http://91.235.165.117:8001/play/a08t/index.m3u8",
-      "url": "http://91.235.165.117:8001/play/a08t/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"
-    },
-    {
-      "title": "History 2 Latin America (1080p)",
-      "name": "History 2 Latin America (1080p)",
-      "stream_url": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
-      "url": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png"
-    },
-    {
-      "title": "History Asia (720p)",
-      "name": "History Asia (720p)",
-      "stream_url": "https://freem3u.xyz/api/live/play.m3u8?vid=9856",
-      "url": "https://freem3u.xyz/api/live/play.m3u8?vid=9856",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png"
-    },
-    {
+    },    {
       "title": "History Hit (1080p)",
       "name": "History Hit (1080p)",
       "stream_url": "https://lds-timeline-rakuten.amagi.tv/playlist.m3u8",
@@ -3878,28 +2082,6 @@
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
     },
     {
-      "title": "Investigation Discovery Latin America (1080p)",
-      "name": "Investigation Discovery Latin America (1080p)",
-      "stream_url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-      "url": "http://38.250.174.39:8199/play/a03f/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
-    },
-    {
-      "title": "Investigation Discovery Latin America South",
-      "name": "Investigation Discovery Latin America South",
-      "stream_url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8",
-      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png"
-    },
-    {
       "title": "National Geographic (Czech Republic)",
       "name": "National Geographic (Czech Republic)",
       "stream_url": "http://88.212.15.50/live/test_ngc/playlist.m3u8",
@@ -3909,39 +2091,6 @@
       "user_agent": "",
       "category": "Documentary",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"
-    },
-    {
-      "title": "National Geographic (Mexico) (1080p)",
-      "name": "National Geographic (Mexico) (1080p)",
-      "stream_url": "http://138.121.15.230:9002/NAT-GEO/index.m3u8",
-      "url": "http://138.121.15.230:9002/NAT-GEO/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png"
-    },
-    {
-      "title": "National Geographic Wild (Romania) HD (1080i)",
-      "name": "National Geographic Wild (Romania) HD (1080i)",
-      "stream_url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
-      "url": "https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png"
-    },
-    {
-      "title": "Pluto TV History",
-      "name": "Pluto TV History",
-      "stream_url": "https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8",
-      "url": "https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "Documentary",
-      "logo": "https://i.imgur.com/XkQD5kM.png"
     },
     {
       "title": "Polsat Viasat History (1080p)",
