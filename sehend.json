@@ -28,6 +28,17 @@
   },
   "channels": [
     {
+      "title": "WAAR TV",
+      "name": "WAAR TV",
+      "stream_url": "http://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8",
+      "url": "http://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRFTxbsdK-yxybiDcOorY1m-PV-UXTBocvUFBIsAb0A"
+    },
+    {
       "title": "Duhok",
       "name": "Duhok",
       "stream_url": "http://rahmmax.org:2052/live/88577072662804/15518509928643/601457.ts",
@@ -48,17 +59,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtPQLU5Xcl221YAOX0ltkE2tNgX8XTaTynfKl-5WK4_w&s"
-    },
-    {
-      "title": "WAAR TV",
-      "name": "WAAR TV",
-      "stream_url": "http://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8",
-      "url": "http://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkRFTxbsdK-yxybiDcOorY1m-PV-UXTBocvUFBIsAb0A"
     },
     {
       "title": "AVA TV",
@@ -105,6 +105,17 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_xlOCtDTfHYWSfEF1SI0ZPIfICZc3qvm1AfNx4T7bdA&s=10"
     },
     {
+      "title": "CHANNEL 8",
+      "name": "CHANNEL 8",
+      "stream_url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
+      "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0cRMylt9FVZfSGc3fxkHegG580fGqN5dbd7IXz5Vj_w&s=10"
+    },
+    {
       "title": "NRT ",
       "name": "NRT ",
       "stream_url": "http://hlspackager.akamaized.net/live/DB/NRT_HD/HLS/NRT_HD.m3u8",
@@ -116,15 +127,147 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17853805.png?v=2"
     },
     {
-      "title": "CHANNEL 8",
-      "name": "CHANNEL 8",
-      "stream_url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
-      "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
+      "title": "Duhok sport ",
+      "name": "Duhok sport ",
+      "stream_url": "http://rahmmax.org:2052/live/22329846500924/17827457219570/602828.ts",
+      "url": "http://rahmmax.org:2052/live/22329846500924/17827457219570/602828.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "SmartIPTV",
+      "category": "وەرزش Sport",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17872692.png?v=3"
+    },
+    {
+      "title": "KURDMAX",
+      "name": "KURDMAX",
+      "stream_url": "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8",
+      "url": "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8",
+      "referer": "https://kurdmax.tv/",
+      "drm_key": "",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "category": "کوردی----Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQjiAZ1NMQu4vrPIV5Twd9DMtXnQ_GgJvD4pRbmj4J3rCv4DvMNdefp9EX"
+    },
+    {
+      "title": "KURDMAX SHOW ",
+      "name": "KURDMAX SHOW ",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
       "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0cRMylt9FVZfSGc3fxkHegG580fGqN5dbd7IXz5Vj_w&s=10"
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1xHDbUySg5nmTYu-SP0RrpNDvle9bA1WvLrAXWr4EA&s=10"
+    },
+    {
+      "title": "Kurdmax sorani",
+      "name": "Kurdmax sorani",
+      "stream_url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8",
+      "url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8",
+      "referer": "https://www.kurdmax.tv/",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQjiAZ1NMQu4vrPIV5Twd9DMtXnQ_GgJvD4pRbmj4J3rCv4DvMNdefp9EX"
+    },
+    {
+      "title": "KURDMAX SHOW SORANI",
+      "name": "KURDMAX SHOW SORANI",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1xHDbUySg5nmTYu-SP0RrpNDvle9bA1WvLrAXWr4EA&s=10"
+    },
+    {
+      "title": "Utv duhok",
+      "name": "Utv duhok",
+      "stream_url": "http://myrestreamer.com:8080/live/09866shwan/lcxgCHm2XU1l4w/50587.ts",
+      "url": "http://myrestreamer.com:8080/live/09866shwan/lcxgCHm2XU1l4w/50587.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw1Qd7tNdX6wa1QyfPtpBKN7mIPEua_sV4wbCBGF2G7w&s=10"
+    },
+    {
+      "title": "Zaxo tv",
+      "name": "Zaxo tv",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630243.png?v=2"
+    },
+    {
+      "title": "Dalal tv",
+      "name": "Dalal tv",
+      "stream_url": "http://myhand.org:8080/live/13221828222185/24373639894075/756981.ts",
+      "url": "http://myhand.org:8080/live/13221828222185/24373639894075/756981.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630244.png?v=2"
+    },
+    {
+      "title": "KANI",
+      "name": "KANI",
+      "stream_url": "http://77.0055.info/live/mh13928/shp5262782/212822.ts",
+      "url": "http://77.0055.info/live/mh13928/shp5262782/212822.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17747835.png?v=2"
+    },
+    {
+      "title": "Ld nujin",
+      "name": "Ld nujin",
+      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392753.m3u8",
+      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392753.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17616449.png?v=3"
+    },
+    {
+      "title": "PÊŞMERGE TV",
+      "name": "PÊŞMERGE TV",
+      "stream_url": "http://183.giatvcdn.com/giatv/giatv-Shawkat/peshmerge/playlist.m3u8",
+      "url": "http://183.giatvcdn.com/giatv/giatv-Shawkat/peshmerge/playlist.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17903859.png?v=3"
+    },
+    {
+      "title": "Ishtar TV",
+      "name": "Ishtar TV",
+      "stream_url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
+      "url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://i.imgur.com/qzApokm.png"
+    },
+    {
+      "title": "Welat tv",
+      "name": "Welat tv",
+      "stream_url": "http://stream.badinan.xyz/welat/tv/playlist.m3u8",
+      "url": "http://stream.badinan.xyz/welat/tv/playlist.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_18107816.png?v=1"
     },
     {
       "title": "GALI KURDISTAN",
@@ -191,160 +334,6 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_18107815.png?v=1"
-    },
-    {
-      "title": "Welat tv",
-      "name": "Welat tv",
-      "stream_url": "http://stream.badinan.xyz/welat/tv/playlist.m3u8",
-      "url": "http://stream.badinan.xyz/welat/tv/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_18107816.png?v=1"
-    },
-    {
-      "title": "KURDMAX",
-      "name": "KURDMAX",
-      "stream_url": "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8",
-      "url": "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8",
-      "referer": "https://kurdmax.tv/",
-      "drm_key": "",
-      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQjiAZ1NMQu4vrPIV5Twd9DMtXnQ_GgJvD4pRbmj4J3rCv4DvMNdefp9EX"
-    },
-    {
-      "title": "Kurdmax sorani",
-      "name": "Kurdmax sorani",
-      "stream_url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8",
-      "url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8",
-      "referer": "https://www.kurdmax.tv/",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQjiAZ1NMQu4vrPIV5Twd9DMtXnQ_GgJvD4pRbmj4J3rCv4DvMNdefp9EX"
-    },
-    {
-      "title": "KURDMAX SHOW ",
-      "name": "KURDMAX SHOW ",
-      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
-      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1xHDbUySg5nmTYu-SP0RrpNDvle9bA1WvLrAXWr4EA&s=10"
-    },
-    {
-      "title": "KURDMAX SHOW SORANI",
-      "name": "KURDMAX SHOW SORANI",
-      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
-      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1xHDbUySg5nmTYu-SP0RrpNDvle9bA1WvLrAXWr4EA&s=10"
-    },
-    {
-      "title": "Utv duhok",
-      "name": "Utv duhok",
-      "stream_url": "http://myrestreamer.com:8080/live/09866shwan/lcxgCHm2XU1l4w/50587.ts",
-      "url": "http://myrestreamer.com:8080/live/09866shwan/lcxgCHm2XU1l4w/50587.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw1Qd7tNdX6wa1QyfPtpBKN7mIPEua_sV4wbCBGF2G7w&s=10"
-    },
-    {
-      "title": "Zaxo tv",
-      "name": "Zaxo tv",
-      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
-      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630243.png?v=2"
-    },
-    {
-      "title": "Dalal tv",
-      "name": "Dalal tv",
-      "stream_url": "http://myhand.org:8080/live/13221828222185/24373639894075/756981.ts",
-      "url": "http://myhand.org:8080/live/13221828222185/24373639894075/756981.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630244.png?v=2"
-    },
-    {
-      "title": "Xabir tv",
-      "name": "Xabir tv",
-      "stream_url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts",
-      "url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630245.png?v=2"
-    },
-    {
-      "title": "KANI",
-      "name": "KANI",
-      "stream_url": "http://77.0055.info/live/mh13928/shp5262782/212822.ts",
-      "url": "http://77.0055.info/live/mh13928/shp5262782/212822.ts",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17747835.png?v=2"
-    },
-    {
-      "title": "Ld nujin",
-      "name": "Ld nujin",
-      "stream_url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392753.m3u8",
-      "url": "http://cf-dana.com:8080/live/moseeda11/943720689172/392753.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17616449.png?v=3"
-    },
-    {
-      "title": "PÊŞMERGE TV",
-      "name": "PÊŞMERGE TV",
-      "stream_url": "http://183.giatvcdn.com/giatv/giatv-Shawkat/peshmerge/playlist.m3u8",
-      "url": "http://183.giatvcdn.com/giatv/giatv-Shawkat/peshmerge/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17903859.png?v=3"
-    },
-    {
-      "title": "Ishtar TV",
-      "name": "Ishtar TV",
-      "stream_url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
-      "url": "http://ishtartv.badinan.xyz:1935/live/iShtarHD/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://i.imgur.com/qzApokm.png"
-    },
-    {
-      "title": "DENGE ZELAL",
-      "name": "DENGE ZELAL",
-      "stream_url": "http://dengezelaltv.com/hls/yayin/index.m3u8",
-      "url": "http://dengezelaltv.com/hls/yayin/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "کوردی----Kurdi",
-      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630246.png?v=5"
     },
     {
       "title": "SIMA TV",
@@ -422,6 +411,17 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17616450.png?v=4"
+    },
+    {
+      "title": "Xabir tv",
+      "name": "Xabir tv",
+      "stream_url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts",
+      "url": "http://12k-service.org/live/Hamid_342690/EIJIT6NP/456279.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630245.png?v=2"
     },
     {
       "title": "RAVAND HD",
