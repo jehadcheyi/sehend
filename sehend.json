@@ -193,10 +193,21 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRw1Qd7tNdX6wa1QyfPtpBKN7mIPEua_sV4wbCBGF2G7w&s=10"
     },
     {
+      "title": "Befrin TV",
+      "name": "Befrin TV",
+      "stream_url": "https://cdn.karwan.tv/befrin-tv/tracks-v1a1/mono.m3u8",
+      "url": "https://cdn.karwan.tv/befrin-tv/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "KURD TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZ4i_gTxNFM9kiMfWq7nK8dCdxgyTXedmk6Q"
+    },
+    {
       "title": "Zaxo tv",
       "name": "Zaxo tv",
-      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
-      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/987516.ts",
+      "stream_url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/601568.ts",
+      "url": "http://rahmmax.org:2052/live/28856347658860/11307958352276/601568.ts",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -213,6 +224,28 @@
       "user_agent": "",
       "category": "کوردی----Kurdi",
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630244.png?v=2"
+    },
+    {
+      "title": "Xabir tv",
+      "name": "Xabir tv",
+      "stream_url": "http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts",
+      "url": "http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17630245.png?v=2"
+    },
+    {
+      "title": "Gewher HD",
+      "name": "Gewher HD",
+      "stream_url": "https://cdn.karwan.tv/gewher-tv/tracks-v1a1/mono.m3u8",
+      "url": "https://cdn.karwan.tv/gewher-tv/tracks-v1a1/mono.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی----Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17616451.png?v=4"
     },
     {
       "title": "KANI",
