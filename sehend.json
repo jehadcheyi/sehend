@@ -4436,92 +4436,15 @@
       "logo": "https://t3.ftcdn.net/jpg/02/69/64/56/360_F_269645677_oAjFKkNrezyIeJ6TmawcwEmERIXlQgi5.jpg"
     },
     {
-      "title": "IRIB Pooya & Nahal | شبکه پویا و نهال",
-      "name": "IRIB Pooya & Nahal | شبکه پویا و نهال",
-      "stream_url": "https://live-aburayhan1112.telewebion.ir/ek/pooya/live/1080p/index.m3u8",
-      "url": "https://live-aburayhan1112.telewebion.ir/ek/pooya/live/1080p/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PooyaTV.ir.png"
-    },
-    {
-      "title": "Persiana Junior | پرشیانا کودک",
-      "name": "Persiana Junior | پرشیانا کودک",
-      "stream_url": "https://junhls.persiana.live/hls/stream.m3u8",
-      "url": "https://junhls.persiana.live/hls/stream.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaJunior.fr.png"
-    },
-    {
-      "title": "24. TRT Çocuk",
-      "name": "24. TRT Çocuk",
-      "stream_url": "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8",
-      "url": "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": ""
-    },
-    {
-      "title": "25. Minika Çocuk",
-      "name": "25. Minika Çocuk",
-      "stream_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/VCywMTv.png"
-    },
-    {
-      "title": "26. Minika GO",
-      "name": "26. Minika GO",
-      "stream_url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/qIoipDq.png"
-    },
-    {
-      "title": "27. Cartoon Network Türkiye",
-      "name": "27. Cartoon Network Türkiye",
-      "stream_url": "http://176.65.153.40:6002/play/a013/index.m3u8",
-      "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
+      "title": "Cartoon Network Asia HD (720p)",
+      "name": "Cartoon Network Asia HD (720p)",
+      "stream_url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
+      "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
       "category": "زاروکان Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
-    },
-    {
-      "title": "Afarin Baxcha (Kids)",
-      "name": "Afarin Baxcha (Kids)",
-      "stream_url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png"
-    },
-    {
-      "title": "Afarin Baxcha (Kids) [Server 2]",
-      "name": "Afarin Baxcha (Kids) [Server 2]",
-      "stream_url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png"
     },
     {
       "title": "Afarin Baxcha (Kids) [Server 3]",
@@ -4533,28 +4456,6 @@
       "user_agent": "",
       "category": "زاروکان Kids",
       "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png"
-    },
-    {
-      "title": "Afarin Baxcha (Kids) [Server 4]",
-      "name": "Afarin Baxcha (Kids) [Server 4]",
-      "stream_url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/chunklist_w1786178933.m3u8",
-      "url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/chunklist_w1786178933.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png"
-    },
-    {
-      "title": "05. MBC 5",
-      "name": "05. MBC 5",
-      "stream_url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
-      "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/fRWaDyF.png"
     },
     {
       "title": "41. Nickelodeon Arabia",
@@ -4590,65 +4491,10 @@
       "logo": "https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png"
     },
     {
-      "title": "44. Ajyal TV",
-      "name": "44. Ajyal TV",
-      "stream_url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
-      "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/i6Y7beR.jpg"
-    },
-    {
-      "title": "ABC Entertains (720p)",
-      "name": "ABC Entertains (720p)",
-      "stream_url": "https://c.mjh.nz/abc-me.m3u8",
-      "url": "https://c.mjh.nz/abc-me.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png"
-    },
-    {
-      "title": "ABC Kids",
-      "name": "ABC Kids",
-      "stream_url": "https://c.mjh.nz/abc-kids.m3u8",
-      "url": "https://c.mjh.nz/abc-kids.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512"
-    },
-    {
-      "title": "Cartoon Cartoons (720p)",
-      "name": "Cartoon Cartoons (720p)",
-      "stream_url": "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8",
-      "url": "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://cartooncartoons.thatsoretro.com/logo"
-    },
-    {
       "title": "Cartoon Network (Japan) HD",
       "name": "Cartoon Network (Japan) HD",
       "stream_url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
       "url": "http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
-    },
-    {
-      "title": "Cartoon Network Asia HD (720p)",
-      "name": "Cartoon Network Asia HD (720p)",
-      "stream_url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
-      "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -4665,28 +4511,6 @@
       "user_agent": "",
       "category": "زاروکان Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
-    },
-    {
-      "title": "Cartoon Network Latin America South Pacific (1080p)",
-      "name": "Cartoon Network Latin America South Pacific (1080p)",
-      "stream_url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
-      "url": "https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
-    },
-    {
-      "title": "Cartoonito Asia HD (720p)",
-      "name": "Cartoonito Asia HD (720p)",
-      "stream_url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
-      "url": "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png"
     },
     {
       "title": "Cartoonito CEE Czechia",
@@ -4711,72 +4535,6 @@
       "logo": "https://i.imgur.com/9MrzLb1.png"
     },
     {
-      "title": "Cartoonito HD (720p)",
-      "name": "Cartoonito HD (720p)",
-      "stream_url": "https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8",
-      "url": "https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/6vYWCD0.png"
-    },
-    {
-      "title": "CCTV-14 HD (1080p)",
-      "name": "CCTV-14 HD (1080p)",
-      "stream_url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-      "url": "http://74.91.26.218:82/live/cctv14hd.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/c5SXW7i.png"
-    },
-    {
-      "title": "Discovery Kids Latin America (1080p)",
-      "name": "Discovery Kids Latin America (1080p)",
-      "stream_url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
-      "url": "http://181.224.200.5:2277/play/a00o/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png"
-    },
-    {
-      "title": "Discovery Kids Latin America Chile (1080p)",
-      "name": "Discovery Kids Latin America Chile (1080p)",
-      "stream_url": "http://38.224.231.176:8000/play/a01j/index.m3u8",
-      "url": "http://38.224.231.176:8000/play/a01j/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png"
-    },
-    {
-      "title": "Discovery Kids Latin America Colombia (1080p)",
-      "name": "Discovery Kids Latin America Colombia (1080p)",
-      "stream_url": "http://38.134.250.110:8000/play/a003/index.m3u8",
-      "url": "http://38.134.250.110:8000/play/a003/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png"
-    },
-    {
-      "title": "Disney Channel (Poland) HD (1080p)",
-      "name": "Disney Channel (Poland) HD (1080p)",
-      "stream_url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
-      "url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg"
-    },
-    {
       "title": "Disney Channel (United States) (720p)",
       "name": "Disney Channel (United States) (720p)",
       "stream_url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test",
@@ -4786,72 +4544,6 @@
       "user_agent": "",
       "category": "زاروکان Kids",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png"
-    },
-    {
-      "title": "Disney Channel EMEA (576p)",
-      "name": "Disney Channel EMEA (576p)",
-      "stream_url": "http://5.57.74.130/Disney/index.m3u8",
-      "url": "http://5.57.74.130/Disney/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg"
-    },
-    {
-      "title": "Disney Channel Latin America Center (1080p)",
-      "name": "Disney Channel Latin America Center (1080p)",
-      "stream_url": "http://181.78.8.199:8000/play/a0dn/index.m3u8",
-      "url": "http://181.78.8.199:8000/play/a0dn/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg"
-    },
-    {
-      "title": "Disney Jr. Latin America (1080p)",
-      "name": "Disney Jr. Latin America (1080p)",
-      "stream_url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
-      "url": "http://190.14.10.19:16000/play/a02d/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
-    },
-    {
-      "title": "Disney Jr. Latin America South (1080p)",
-      "name": "Disney Jr. Latin America South (1080p)",
-      "stream_url": "http://45.185.163.75:8000/play/a016/index.m3u8",
-      "url": "http://45.185.163.75:8000/play/a016/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg"
-    },
-    {
-      "title": "Disney TV (576p)",
-      "name": "Disney TV (576p)",
-      "stream_url": "https://wer.hopslan.com/disneyX/index.m3u8",
-      "url": "https://wer.hopslan.com/disneyX/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bd/Disney_TV.svg/revision/latest?cb=20260702151217"
-    },
-    {
-      "title": "Garfield and Friends",
-      "name": "Garfield and Friends",
-      "stream_url": "https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8",
-      "url": "https://jmp2.uk/plu-677f927554f43dad4b3258aa.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/evzfe9C.png"
     },
     {
       "title": "JapanimTV (1080p)",
@@ -4865,28 +4557,6 @@
       "logo": "https://static-cdn.jtvnw.net/jtv_user_pictures/6b97e19f-4243-4d48-b794-ff8cf54d795f-profile_image-300x300.png"
     },
     {
-      "title": "Nick Jr. (Italy) (720p)",
-      "name": "Nick Jr. (Italy) (720p)",
-      "stream_url": "http://102.129.186.182:81/nick/index.m3u8",
-      "url": "http://102.129.186.182:81/nick/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/6p3eFgf.png"
-    },
-    {
-      "title": "Nick Jr. Club (Germany) (720p)",
-      "name": "Nick Jr. Club (Germany) (720p)",
-      "stream_url": "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8",
-      "url": "https://jmp2.uk/plu-67f3eb1c443f0671bc03ece8.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://images.pluto.tv/channels/67f3eb1c443f0671bc03ece8/colorLogoPNG_1748329104247.png"
-    },
-    {
       "title": "Nick Jr. Club (United States) BR (720p)",
       "name": "Nick Jr. Club (United States) BR (720p)",
       "stream_url": "https://jmp2.uk/plu-6824ce95f09106f4b18f4114.m3u8",
@@ -4896,72 +4566,6 @@
       "user_agent": "",
       "category": "زاروکان Kids",
       "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png"
-    },
-    {
-      "title": "Nick Jr. Latin America (1080p)",
-      "name": "Nick Jr. Latin America (1080p)",
-      "stream_url": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
-      "url": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/KT4tdQs.png"
-    },
-    {
-      "title": "Nick/Comedy Central +1",
-      "name": "Nick/Comedy Central +1",
-      "stream_url": "http://90.183.52.46:4000/play/a046/index.m3u8",
-      "url": "http://90.183.52.46:4000/play/a046/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/08ZUI9k.png"
-    },
-    {
-      "title": "Nickelodeon (Brazil) (480p)",
-      "name": "Nickelodeon (Brazil) (480p)",
-      "stream_url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
-      "url": "https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/E84jnP8.png"
-    },
-    {
-      "title": "Nickelodeon (France) (720p)",
-      "name": "Nickelodeon (France) (720p)",
-      "stream_url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
-      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/E84jnP8.png"
-    },
-    {
-      "title": "Nickelodeon (Germany)",
-      "name": "Nickelodeon (Germany)",
-      "stream_url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-      "url": "https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/E84jnP8.png"
-    },
-    {
-      "title": "Nickelodeon CIS (1080p)",
-      "name": "Nickelodeon CIS (1080p)",
-      "stream_url": "https://stream8.cinerama.uz/1500/playlist.m3u8",
-      "url": "https://stream8.cinerama.uz/1500/playlist.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://i.imgur.com/E84jnP8.png"
     },
     {
       "title": "Starz Kids & Family (1080p)",
@@ -4975,37 +4579,26 @@
       "logo": "https://i.imgur.com/eE9FzEP.png"
     },
     {
-      "title": "ZB Cartoon (1080p)",
-      "name": "ZB Cartoon (1080p)",
-      "stream_url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
+      "title": "27. Cartoon Network Türkiye",
+      "name": "27. Cartoon Network Türkiye",
+      "stream_url": "http://176.65.153.40:6002/play/a013/index.m3u8",
+      "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
       "category": "زاروکان Kids",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/zbcatun.png"
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png"
     },
     {
-      "title": "FX 2 | اف‌ایکس ۲",
-      "name": "FX 2 | اف‌ایکس ۲",
-      "stream_url": "https://toonixhls.wns.live/hls/stream.m3u8",
-      "url": "https://toonixhls.wns.live/hls/stream.m3u8",
+      "title": "Persiana Junior | پرشیانا کودک",
+      "name": "Persiana Junior | پرشیانا کودک",
+      "stream_url": "https://junhls.persiana.live/hls/stream.m3u8",
+      "url": "https://junhls.persiana.live/hls/stream.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
       "category": "زاروکان Kids",
-      "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/FX2.ir.png"
-    },
-    {
-      "title": "4U Family | فور یو خانواده",
-      "name": "4U Family | فور یو خانواده",
-      "stream_url": "https://familyhls.4utv.live/hls/stream.m3u8",
-      "url": "https://familyhls.4utv.live/hls/stream.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "زاروکان Kids",
-      "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/4UFamily.tr.png"
+      "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaJunior.fr.png"
     },
     {
       "title": "Duhok Movies",
