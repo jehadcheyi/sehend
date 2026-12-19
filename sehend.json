@@ -258,8 +258,8 @@
       ]
     },
     {
-      "title": "NRT ",
-      "name": "NRT ",
+      "title": "NRT",
+      "name": "NRT",
       "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/8",
       "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/8",
       "referer": "",
@@ -276,7 +276,7 @@
           "drm_key": ""
         },
         {
-          "name": "NRT ",
+          "name": "NRT",
           "url": "http://hlspackager.akamaized.net/live/DB/NRT_HD/HLS/NRT_HD.m3u8",
           "referer": "",
           "user_agent": "",
@@ -332,8 +332,8 @@
       ]
     },
     {
-      "title": "KURDMAX SHOW ",
-      "name": "KURDMAX SHOW ",
+      "title": "KURDMAX SHOW",
+      "name": "KURDMAX SHOW",
       "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2289",
       "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2289",
       "referer": "",
@@ -350,7 +350,7 @@
           "drm_key": ""
         },
         {
-          "name": "KURDMAX SHOW ",
+          "name": "KURDMAX SHOW",
           "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
           "referer": "",
           "user_agent": "",
@@ -1083,8 +1083,8 @@
       ]
     },
     {
-      "title": "Mix kurd ",
-      "name": "Mix kurd ",
+      "title": "Mix kurd",
+      "name": "Mix kurd",
       "stream_url": "http://avrstream.com:1935/live/Mix-kurdy/tracks-v1a1/mono.m3u8",
       "url": "http://avrstream.com:1935/live/Mix-kurdy/tracks-v1a1/mono.m3u8",
       "referer": "",
@@ -1094,7 +1094,7 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737278.png?v=4",
       "streams": [
         {
-          "name": "Mix kurd ",
+          "name": "Mix kurd",
           "url": "http://avrstream.com:1935/live/Mix-kurdy/tracks-v1a1/mono.m3u8",
           "referer": "",
           "user_agent": "",
@@ -2358,8 +2358,8 @@
       ]
     },
     {
-      "title": "Duhok sport ",
-      "name": "Duhok sport ",
+      "title": "Duhok sport",
+      "name": "Duhok sport",
       "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309163",
       "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309163",
       "referer": "",
@@ -2376,7 +2376,7 @@
           "drm_key": ""
         },
         {
-          "name": "Duhok sport ",
+          "name": "Duhok sport",
           "url": "http://22445522.info/live/po07T6DaiE/Hrvdbfuev/212838.ts",
           "referer": "",
           "user_agent": "SmartIPTV",
@@ -2412,10 +2412,10 @@
       ]
     },
     {
-      "title": "FALCON SPORT 1 ",
-      "name": "FALCON SPORT 1 ",
-      "stream_url": "https:\/\/iptv-stream-proxy.amanjmnj80.workers.dev\/playlist.m3u8?url=http:\/\/fgadsfadsfadsfdsf.servequake.com\/live\/ku\/ku\/unit\/falcone_1\/tracks-v1a1\/index.m3u8",
-      "url": "https:\/\/iptv-stream-proxy.amanjmnj80.workers.dev\/playlist.m3u8?url=http:\/\/fgadsfadsfadsfdsf.servequake.com\/live\/ku\/ku\/unit\/falcone_1\/tracks-v1a1\/index.m3u8",
+      "title": "FALCON SPORT 1",
+      "name": "FALCON SPORT 1",
+      "stream_url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8",
+      "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -2423,8 +2423,8 @@
       "logo": "",
       "streams": [
         {
-          "name": "FALCON SPORT 1 ",
-          "url": "https:\/\/iptv-stream-proxy.amanjmnj80.workers.dev\/playlist.m3u8?url=http:\/\/fgadsfadsfadsfdsf.servequake.com\/live\/ku\/ku\/unit\/falcone_1\/tracks-v1a1\/index.m3u8",
+          "name": "FALCON SPORT 1",
+          "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -2432,10 +2432,10 @@
       ]
     },
     {
-      "title": "FALCON SPORT 2 ",
-      "name": "FALCON SPORT 2 ",
-      "stream_url": "https:\/\/iptv-stream-proxy.amanjmnj80.workers.dev\/playlist.m3u8?url=http:\/\/fgadsfadsfadsfdsf.servequake.com\/live\/ku\/ku\/unit\/falcone_2\/tracks-v1a1\/index.m3u8",
-      "url": "https:\/\/iptv-stream-proxy.amanjmnj80.workers.dev\/playlist.m3u8?url=http:\/\/fgadsfadsfadsfdsf.servequake.com\/live\/ku\/ku\/unit\/falcone_2\/tracks-v1a1\/index.m3u8",
+      "title": "FALCON SPORT 2",
+      "name": "FALCON SPORT 2",
+      "stream_url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
+      "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -2443,8 +2443,8 @@
       "logo": "",
       "streams": [
         {
-          "name": "FALCON SPORT 2 ",
-          "url": "https:\/\/iptv-stream-proxy.amanjmnj80.workers.dev\/playlist.m3u8?url=http:\/\/fgadsfadsfadsfdsf.servequake.com\/live\/ku\/ku\/unit\/falcone_2\/tracks-v1a1\/index.m3u8",
+          "name": "FALCON SPORT 2",
+          "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -2452,8 +2452,8 @@
       ]
     },
     {
-      "title": "ZAXO SPORT ",
-      "name": "ZAXO SPORT ",
+      "title": "ZAXO SPORT",
+      "name": "ZAXO SPORT",
       "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307160",
       "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307160",
       "referer": "",
@@ -2470,7 +2470,7 @@
           "drm_key": ""
         },
         {
-          "name": "ZAXO SPORT ",
+          "name": "ZAXO SPORT",
           "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/427838.ts",
           "referer": "",
           "user_agent": "",
@@ -2479,8 +2479,8 @@
       ]
     },
     {
-      "title": "NRT-SPORT ",
-      "name": "NRT-SPORT ",
+      "title": "NRT-SPORT",
+      "name": "NRT-SPORT",
       "stream_url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
       "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
       "referer": "",
@@ -2490,7 +2490,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-jCjj8PwO6JUNAYnBndctc6SP-NV1LTMGkrA36pjY6w&s=10",
       "streams": [
         {
-          "name": "NRT-SPORT ",
+          "name": "NRT-SPORT",
           "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -2871,7 +2871,6 @@
           "drm_key": ""
         }
       ]
-    },
     },
     {
       "title": "Bin sport 2 HD",
@@ -4997,8 +4996,8 @@
       ]
     },
     {
-      "title": "MBC DRAMA ",
-      "name": "MBC DRAMA ",
+      "title": "MBC DRAMA",
+      "name": "MBC DRAMA",
       "stream_url": "http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8",
       "url": "http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8",
       "referer": "",
@@ -5008,7 +5007,7 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17904736.png?v=1",
       "streams": [
         {
-          "name": "MBC DRAMA ",
+          "name": "MBC DRAMA",
           "url": "http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -5144,8 +5143,8 @@
       ]
     },
     {
-      "title": "Mbc bollywood ",
-      "name": "Mbc bollywood ",
+      "title": "Mbc bollywood",
+      "name": "Mbc bollywood",
       "stream_url": "http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
       "url": "http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
       "referer": "",
@@ -5155,7 +5154,7 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17904747.png?v=1",
       "streams": [
         {
-          "name": "Mbc bollywood ",
+          "name": "Mbc bollywood",
           "url": "http://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -5204,8 +5203,8 @@
       ]
     },
     {
-      "title": "الجزيرة ",
-      "name": "الجزيرة ",
+      "title": "الجزيرة",
+      "name": "الجزيرة",
       "stream_url": "http://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8",
       "url": "http://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8",
       "referer": "",
@@ -5215,7 +5214,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAqcsFCku8bPnFt9I513ry5dKIPT2fz8CSq_RwXNSqrg&s=10",
       "streams": [
         {
-          "name": "الجزيرة ",
+          "name": "الجزيرة",
           "url": "http://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -6498,8 +6497,8 @@
       ]
     },
     {
-      "title": "ATV AVRUPA ",
-      "name": "ATV AVRUPA ",
+      "title": "ATV AVRUPA",
+      "name": "ATV AVRUPA",
       "stream_url": "http://streamer.uzunmuhalefet.com/turkish/turkuvaz/atvavrupa.m3u8",
       "url": "http://streamer.uzunmuhalefet.com/turkish/turkuvaz/atvavrupa.m3u8",
       "referer": "",
@@ -6509,7 +6508,7 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17661269.png?v=2",
       "streams": [
         {
-          "name": "ATV AVRUPA ",
+          "name": "ATV AVRUPA",
           "url": "http://streamer.uzunmuhalefet.com/turkish/turkuvaz/atvavrupa.m3u8",
           "referer": "",
           "user_agent": "",
@@ -6538,8 +6537,8 @@
       ]
     },
     {
-      "title": "Kanal 7 ",
-      "name": "Kanal 7 ",
+      "title": "Kanal 7",
+      "name": "Kanal 7",
       "stream_url": "http://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8",
       "url": "http://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8",
       "referer": "",
@@ -6549,7 +6548,7 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17661272.png?v=2",
       "streams": [
         {
-          "name": "Kanal 7 ",
+          "name": "Kanal 7",
           "url": "http://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8",
           "referer": "",
           "user_agent": "",
@@ -6758,8 +6757,8 @@
       ]
     },
     {
-      "title": "Teve2 turkey ",
-      "name": "Teve2 turkey ",
+      "title": "Teve2 turkey",
+      "name": "Teve2 turkey",
       "stream_url": "http://teve2vod.duhnet.tv/S12/HLS_VOD/382843_2e5b/index.m3u8",
       "url": "http://teve2vod.duhnet.tv/S12/HLS_VOD/382843_2e5b/index.m3u8",
       "referer": "",
@@ -6769,7 +6768,7 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/temp/5479.png?ts=1791929857864",
       "streams": [
         {
-          "name": "Teve2 turkey ",
+          "name": "Teve2 turkey",
           "url": "http://teve2vod.duhnet.tv/S12/HLS_VOD/382843_2e5b/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -7938,8 +7937,8 @@
       ]
     },
     {
-      "title": "MMN QURAN ",
-      "name": "MMN QURAN ",
+      "title": "MMN QURAN",
+      "name": "MMN QURAN",
       "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/29348",
       "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/29348",
       "referer": "",
@@ -7956,7 +7955,7 @@
           "drm_key": ""
         },
         {
-          "name": "MMN QURAN ",
+          "name": "MMN QURAN",
           "url": "http://mmn.mypsx.net:1935/live/mmnhdquran/playlist.m3u8",
           "referer": "",
           "user_agent": "",
@@ -8339,8 +8338,8 @@
       ]
     },
     {
-      "title": "Niga movies ",
-      "name": "Niga movies ",
+      "title": "Niga movies",
+      "name": "Niga movies",
       "stream_url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601515.ts",
       "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601515.ts",
       "referer": "",
@@ -8350,7 +8349,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfor1DyAWkurjNztEGUTZ0VZuvd067lnWefh3GYUd-2g&s=10",
       "streams": [
         {
-          "name": "Niga movies ",
+          "name": "Niga movies",
           "url": "http://rahmmax.org:2052/live/18556549459333/32406762520313/601515.ts",
           "referer": "",
           "user_agent": "",
@@ -8399,8 +8398,8 @@
       ]
     },
     {
-      "title": "NEWLINE MOVIES ",
-      "name": "NEWLINE MOVIES ",
+      "title": "NEWLINE MOVIES",
+      "name": "NEWLINE MOVIES",
       "stream_url": "http://007799.link/live/373887646/83307738037/212778.ts",
       "url": "http://007799.link/live/373887646/83307738037/212778.ts",
       "referer": "",
@@ -8410,7 +8409,7 @@
       "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17737223.png?v=2",
       "streams": [
         {
-          "name": "NEWLINE MOVIES ",
+          "name": "NEWLINE MOVIES",
           "url": "http://007799.link/live/373887646/83307738037/212778.ts",
           "referer": "",
           "user_agent": "",
@@ -8439,8 +8438,8 @@
       ]
     },
     {
-      "title": "Disney movies ",
-      "name": "Disney movies ",
+      "title": "Disney movies",
+      "name": "Disney movies",
       "stream_url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PMC7L8U7RR5GDK/15010/index.m3u8",
       "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PMC7L8U7RR5GDK/15010/index.m3u8",
       "referer": "",
@@ -8450,7 +8449,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc8JFINadDfQP0vJBtBAlXfF0XYzcV_bOusPWq1UwQxw&s=10",
       "streams": [
         {
-          "name": "Disney movies ",
+          "name": "Disney movies",
           "url": "http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/PMC7L8U7RR5GDK/15010/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -8479,8 +8478,8 @@
       ]
     },
     {
-      "title": "Made in Hollywood ",
-      "name": "Made in Hollywood ",
+      "title": "Made in Hollywood",
+      "name": "Made in Hollywood",
       "stream_url": "http://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8",
       "url": "http://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8",
       "referer": "",
@@ -8490,7 +8489,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXpDK6oz4fDGDbtmHh_1pRp9p8ExnKsirPzkKVsyjOZw&s=10",
       "streams": [
         {
-          "name": "Made in Hollywood ",
+          "name": "Made in Hollywood",
           "url": "http://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8",
           "referer": "",
           "user_agent": "",
@@ -8499,8 +8498,8 @@
       ]
     },
     {
-      "title": "Movies thriller ",
-      "name": "Movies thriller ",
+      "title": "Movies thriller",
+      "name": "Movies thriller",
       "stream_url": "http://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8",
       "url": "http://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8",
       "referer": "",
@@ -8510,7 +8509,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbBsZy4UhTzGFKKjByrnXyuAvVwhP6DdHmiFydynlz-g&s=10",
       "streams": [
         {
-          "name": "Movies thriller ",
+          "name": "Movies thriller",
           "url": "http://shd-amg-fast.edgenextcdn.net/tx012/1080p-d/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -8519,8 +8518,8 @@
       ]
     },
     {
-      "title": "Movies Action ",
-      "name": "Movies Action ",
+      "title": "Movies Action",
+      "name": "Movies Action",
       "stream_url": "http://shd-amg-fast.edgenextcdn.net/tx011/1080p-d/index.m3u8",
       "url": "http://shd-amg-fast.edgenextcdn.net/tx011/1080p-d/index.m3u8",
       "referer": "",
@@ -8530,7 +8529,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCqo51omep5ynYikYmULgUt44unekLLVU_f37DPCw_0w&s=10",
       "streams": [
         {
-          "name": "Movies Action ",
+          "name": "Movies Action",
           "url": "http://shd-amg-fast.edgenextcdn.net/tx011/1080p-d/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -8539,8 +8538,8 @@
       ]
     },
     {
-      "title": "افلام مصرية ",
-      "name": "افلام مصرية ",
+      "title": "افلام مصرية",
+      "name": "افلام مصرية",
       "stream_url": "https://707a7c76e6034ca9aba47e6eed3d5a8b.mediatailor.eu-west-1.amazonaws.com/v1/manifest/065e37dd36f6dc7043679a61592f17340f3617b6/amagi-now-prod-live-hls-web-prerolls/6b36c5f5-e1a5-446c-848f-2f535cfa2573/0.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264",
       "url": "https://707a7c76e6034ca9aba47e6eed3d5a8b.mediatailor.eu-west-1.amazonaws.com/v1/manifest/065e37dd36f6dc7043679a61592f17340f3617b6/amagi-now-prod-live-hls-web-prerolls/6b36c5f5-e1a5-446c-848f-2f535cfa2573/0.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264",
       "referer": "",
@@ -8550,7 +8549,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaa7jhJsxmOdiiEV91-AItfuUMfRM37hD-eTqMrCihtA&s=10",
       "streams": [
         {
-          "name": "افلام مصرية ",
+          "name": "افلام مصرية",
           "url": "https://707a7c76e6034ca9aba47e6eed3d5a8b.mediatailor.eu-west-1.amazonaws.com/v1/manifest/065e37dd36f6dc7043679a61592f17340f3617b6/amagi-now-prod-live-hls-web-prerolls/6b36c5f5-e1a5-446c-848f-2f535cfa2573/0.m3u8?aws.manifestfilter=video_height:144-720;video_codec:H264&video_height=144-720&video_codec=H264",
           "referer": "",
           "user_agent": "",
@@ -8599,8 +8598,8 @@
       ]
     },
     {
-      "title": "Mix hollywood ",
-      "name": "Mix hollywood ",
+      "title": "Mix hollywood",
+      "name": "Mix hollywood",
       "stream_url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
       "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
       "referer": "",
@@ -8610,7 +8609,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9gkbPujS-653niuTRAtgW8sxmJlkkz1LEYBmUaLggQ&s=10",
       "streams": [
         {
-          "name": "Mix hollywood ",
+          "name": "Mix hollywood",
           "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
           "referer": "",
           "user_agent": "",
@@ -14306,8 +14305,8 @@
       ]
     },
     {
-      "title": "DUHOK RADIO ",
-      "name": "DUHOK RADIO ",
+      "title": "DUHOK RADIO",
+      "name": "DUHOK RADIO",
       "stream_url": "https://radio.garden/api/ara/content/listen/blqTOwxX/channel.mp3?hl=ar&1791636824037",
       "url": "https://radio.garden/api/ara/content/listen/blqTOwxX/channel.mp3?hl=ar&1791636824037",
       "referer": "",
@@ -14317,7 +14316,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRn8FeT0jFQVdjE2QK0mLkq9OfwPcnAYas2uMlLTuHHrA&s=10",
       "streams": [
         {
-          "name": "DUHOK RADIO ",
+          "name": "DUHOK RADIO",
           "url": "https://radio.garden/api/ara/content/listen/blqTOwxX/channel.mp3?hl=ar&1791636824037",
           "referer": "",
           "user_agent": "",
@@ -14346,8 +14345,8 @@
       ]
     },
     {
-      "title": "Traffic ",
-      "name": "Traffic ",
+      "title": "Traffic",
+      "name": "Traffic",
       "stream_url": "http://212.237.124.15:8686/pssend",
       "url": "http://212.237.124.15:8686/pssend",
       "referer": "",
@@ -14357,7 +14356,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRMh0v5Ph3KfHKojUNEooB0Vx6xC285mhgiTwsqvLOSQ&s=10",
       "streams": [
         {
-          "name": "Traffic ",
+          "name": "Traffic",
           "url": "http://212.237.124.15:8686/pssend",
           "referer": "",
           "user_agent": "",
@@ -14366,8 +14365,8 @@
       ]
     },
     {
-      "title": "Waar radio ",
-      "name": "Waar radio ",
+      "title": "Waar radio",
+      "name": "Waar radio",
       "stream_url": "https://c4.radioboss.fm:8633/stream",
       "url": "https://c4.radioboss.fm:8633/stream",
       "referer": "",
@@ -14377,7 +14376,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4eUlLGQaWzITbxgr-YKTtrj3Z5n_OXTjpBUsb6AWlHw&s=10",
       "streams": [
         {
-          "name": "Waar radio ",
+          "name": "Waar radio",
           "url": "https://c4.radioboss.fm:8633/stream",
           "referer": "",
           "user_agent": "",
@@ -14586,8 +14585,8 @@
       ]
     },
     {
-      "title": "Dawat radio ",
-      "name": "Dawat radio ",
+      "title": "Dawat radio",
+      "name": "Dawat radio",
       "stream_url": "https://stream-179.surfernetwork.com/yr5dpxrr7mzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5cjVkcHhycjdtenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJOR0V2LWcwV1JPMkVsNVY3TGxMeHJ3IiwiaWF0IjoxNzkyMDcwNzkzLCJleHAiOjE3OTIwNzA4NTN9.Eq31WjIR5IQMqtYOrhTy79hVKY6a0Hmjvnbbm_m9PN4",
       "url": "https://stream-179.surfernetwork.com/yr5dpxrr7mzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5cjVkcHhycjdtenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJOR0V2LWcwV1JPMkVsNVY3TGxMeHJ3IiwiaWF0IjoxNzkyMDcwNzkzLCJleHAiOjE3OTIwNzA4NTN9.Eq31WjIR5IQMqtYOrhTy79hVKY6a0Hmjvnbbm_m9PN4",
       "referer": "",
@@ -14597,7 +14596,7 @@
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQXf5Zr4bSU4K_aq65bQ1lwDjOBswlWxIzQ_EcVFFJyw&s=10",
       "streams": [
         {
-          "name": "Dawat radio ",
+          "name": "Dawat radio",
           "url": "https://stream-179.surfernetwork.com/yr5dpxrr7mzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ5cjVkcHhycjdtenV2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJOR0V2LWcwV1JPMkVsNVY3TGxMeHJ3IiwiaWF0IjoxNzkyMDcwNzkzLCJleHAiOjE3OTIwNzA4NTN9.Eq31WjIR5IQMqtYOrhTy79hVKY6a0Hmjvnbbm_m9PN4",
           "referer": "",
           "user_agent": "",
