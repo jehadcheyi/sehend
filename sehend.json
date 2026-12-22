@@ -1775,7 +1775,7 @@
     {
       "title": "AVA SPORT",
       "name": "AVA SPORT",
-      "stream_url": "https:\/\/andam.uk\/ytlive\/avasport\/index.m3u8",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/4690",
       "url": "https:\/\/andam.uk\/ytlive\/avasport\/index.m3u8",
       "referer": "",
       "drm_key": "",
@@ -1785,7 +1785,7 @@
       "streams": [
         {
           "name": "AVA SPORT",
-          "url": "https:\/\/andam.uk\/ytlive\/avasport\/index.m3u8",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4690",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
