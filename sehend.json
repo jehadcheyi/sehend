@@ -121,6 +121,13 @@
         },
         {
           "name": "AVA TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/117",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "AVA TV [Server 3]",
           "url": "https://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV.m3u8",
           "referer": "",
           "user_agent": "",
@@ -148,20 +155,27 @@
         },
         {
           "name": "RUDAW [Server 2]",
-          "url": "http://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/87",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
         },
         {
           "name": "RUDAW [Server 3]",
-          "url": "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
+          "url": "http://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
         },
         {
           "name": "RUDAW [Server 4]",
+          "url": "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "RUDAW [Server 5]",
           "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
           "referer": "",
           "user_agent": "",
@@ -188,7 +202,14 @@
           "drm_key": ""
         },
         {
-          "name": "K24",
+          "name": "K24 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/127",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "K24 [Server 3]",
           "url": "http://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8",
           "referer": "",
           "user_agent": "",
@@ -213,6 +234,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "KURDISTAN TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/170",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -233,6 +261,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "CHANNEL 8 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4687",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -250,6 +285,13 @@
         {
           "name": "NRT",
           "url": "http://hlspackager.akamaized.net/live/DB/NRT_HD/HLS/NRT_HD.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "NRT [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/86",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -292,6 +334,13 @@
           "url": "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8",
           "referer": "https://kurdmax.tv/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+          "drm_key": ""
+        },
+        {
+          "name": "KURDMAX [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/158",
+          "referer": "",
+          "user_agent": "",
           "drm_key": ""
         }
       ]
@@ -554,6 +603,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "GALI KURDISTAN [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/182",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -571,6 +627,13 @@
         {
           "name": "KURDSAT NEWS",
           "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "KURDSAT NEWS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/85",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -594,6 +657,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "KURDSAT [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/84",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -611,6 +681,13 @@
         {
           "name": "Payam",
           "url": "https://ameditv.ai.studio/api/proxy?url=https://hlspackager.akamaized.net/live/DB/PAYAM_TV/HLS/PAYAM_TV.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Payam [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/100",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -634,6 +711,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Kirkuk tv [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/125",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -651,6 +735,13 @@
         {
           "name": "NUCHA TV",
           "url": "http://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "NUCHA TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5605",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -674,6 +765,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Mix kurd [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5569",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -691,6 +789,13 @@
         {
           "name": "Barin family",
           "url": "http://baskhd.ddns.net:40/live/BarinfamilyHD/mono.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Barin family [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4325",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -814,6 +919,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Bangawaz tv [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/192",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -834,6 +946,13 @@
           "referer": "https://www.speda.net/",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "SPEDA TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/103",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -852,6 +971,13 @@
           "name": "SPEDA drama",
           "url": "https://www.speda2.site/upload/images/spedadrama.m3u8",
           "referer": "https://www.speda.net/",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "SPEDA drama [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/201",
+          "referer": "",
           "user_agent": "",
           "drm_key": ""
         }
@@ -914,6 +1040,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "BNAR HD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4328",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -934,6 +1067,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "AVAR TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4692",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -951,6 +1091,13 @@
         {
           "name": "RANYA CITY",
           "url": "https://avr.host247.net/Ranya/RanyaCity/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "RANYA CITY [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5573",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -994,6 +1141,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "NRT2 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/152",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1011,6 +1165,13 @@
         {
           "name": "NRT4",
           "url": "http://tv.live-python.com/live/dyfnrgbj/nyajfna/701623.ts",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "NRT4 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/156",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1034,6 +1195,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "AVA series [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4904",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1051,6 +1219,13 @@
         {
           "name": "Bask",
           "url": "http://baskhd.ddns.net:40/live/baskhd/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Bask [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5571",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1074,6 +1249,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Cihan [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4366",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1091,6 +1273,13 @@
         {
           "name": "Khak",
           "url": "http://bblserver.ddns.net:1935/stream/khakhd/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Khak [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/98",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1114,6 +1303,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Jin tv [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5024",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1134,6 +1330,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Ranya tv [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/163",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1151,6 +1354,13 @@
         {
           "name": "KURDANA TV",
           "url": "http://max4kcdn.com:8080/live/5161699711/3840575058/147422.ts",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "KURDANA TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/131",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1197,6 +1407,13 @@
         },
         {
           "name": "Derin [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5537",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Derin [Server 3]",
           "url": "http://baskhd.ddns.net:40/live/Derin/playlist.m3u8",
           "referer": "",
           "user_agent": "",
@@ -1218,6 +1435,13 @@
         {
           "name": "IRAQIA KURDÎ",
           "url": "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "IRAQIA KURDÎ [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/181",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1301,6 +1525,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "CIRA TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5023",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1344,6 +1575,13 @@
         },
         {
           "name": "SHAMS TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5575",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "SHAMS TV [Server 3]",
           "url": "https://stream.shams.tv/hls/0/stream.m3u8",
           "referer": "",
           "user_agent": "",
@@ -1391,6 +1629,13 @@
         },
         {
           "name": "ZAROK TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5018",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ZAROK TV [Server 3]",
           "url": "https://zindisorani.zaroktv.com.tr/hls/stream.m3u8",
           "referer": "",
           "user_agent": "",
@@ -1438,6 +1683,13 @@
         },
         {
           "name": "FARMODA TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5580",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "FARMODA TV [Server 3]",
           "url": "http://avrstream.com:1935/live/FarmodaTV/playlist.m3u8",
           "referer": "",
           "user_agent": "",
@@ -1479,6 +1731,13 @@
         {
           "name": "Kurdistan 24 (K24)",
           "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Kurdistan 24 (K24) [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/127",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1662,6 +1921,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Mihrab TVHD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/154",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1725,6 +1991,13 @@
         },
         {
           "name": "TRT kurdi [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5030",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "TRT kurdi [Server 3]",
           "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
           "referer": "",
           "user_agent": "",
@@ -1776,7 +2049,7 @@
       "title": "AVA SPORT",
       "name": "AVA SPORT",
       "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/4690",
-      "url": "https:\/\/andam.uk\/ytlive\/avasport\/index.m3u8",
+      "url": "https://andam.uk/ytlive/avasport/index.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1849,6 +2122,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Iraqi sport [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/3908",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -1866,6 +2146,13 @@
         {
           "name": "GK PLUS",
           "url": "https://live.host247.net/gk/gkplus/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "GK PLUS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5583",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -2550,6 +2837,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "الجزيره وثايقيه [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4688",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -2647,6 +2941,13 @@
         {
           "name": "Wild Earth",
           "url": "http://wildearth-plex.amagi.tv/masterR1080p.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Wild Earth [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4715",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -2792,7 +3093,14 @@
           "drm_key": ""
         },
         {
-          "name": "Asharq Discovery (1080p)",
+          "name": "Asharqdiscovery [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5590",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Asharq Discovery (1080p) [Server 3]",
           "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
           "referer": "",
           "user_agent": "",
@@ -3477,6 +3785,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Persiana Cinema | پرشیانا سینما [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5448",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -3514,6 +3829,13 @@
         {
           "name": "Persiana Comedy | پرشیانا کمدی",
           "url": "https://comedyhls.persiana.live/hls/stream.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Persiana Comedy | پرشیانا کمدی [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4891",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -3597,6 +3919,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Meta Film TV | متا فیلم [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4908",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -3634,6 +3963,13 @@
         {
           "name": "AVA Series | آوا سریال",
           "url": "https://avaserieshls.wns.live/hls/stream.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "AVA Series | آوا سریال [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4904",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -3737,6 +4073,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Navahang TV | نواهنگ [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4918",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -3754,6 +4097,13 @@
         {
           "name": "Persiana Music | پرشیانا موسیقی",
           "url": "https://musichls.persiana.live/hls/stream.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Persiana Music | پرشیانا موسیقی [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4888",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -3817,6 +4167,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Persiana Nostalgia | پرشیانا نوستالژی [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4897",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -3877,6 +4234,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "4U TV | فور یو [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4853",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -3894,6 +4258,13 @@
         {
           "name": "Persiana Iranian | پرشیانا ایرانیان",
           "url": "https://irhls.persiana.live/hls/stream.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Persiana Iranian | پرشیانا ایرانیان [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4890",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -4057,6 +4428,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "MBC Action [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/221",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -4117,6 +4495,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "MBC 1 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4725",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -4134,6 +4519,13 @@
         {
           "name": "MBC 2",
           "url": "http://premium2.ottpro2.org:8789/live/alexandre/5939369/21189.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MBC 2 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5591",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -4411,6 +4803,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "الحدث alarabiya [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4724",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -4428,6 +4827,13 @@
         {
           "name": "الجزيرة",
           "url": "http://live-hls-v3-aja.getaj.net/AJA-V3/index.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "الجزيرة [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/184",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -4468,6 +4874,13 @@
         {
           "name": "Al arabya",
           "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Al arabya [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/171",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -4711,6 +5124,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "RTarab [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/178",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -4771,6 +5191,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "01. MBC 1 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4725",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -4808,6 +5235,13 @@
         {
           "name": "06. MBC Iraq",
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "06. MBC Iraq [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4726",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -5691,6 +6125,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "ATV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/153",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -6048,6 +6489,13 @@
         {
           "name": "02. ATV",
           "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "02. ATV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/153",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -7151,6 +7599,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "MMN QURAN [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/211",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -7168,6 +7623,13 @@
         {
           "name": "IMK Quran",
           "url": "http://avrstream.com:1935/live/IMKQURANHD/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "IMK Quran [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5577",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -7231,6 +7693,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Afarin Baxcha (Kids) [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/220",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -7271,6 +7740,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "42. Cartoon Network Arabic [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4701",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -7288,6 +7764,13 @@
         {
           "name": "43. Spacetoon",
           "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "43. Spacetoon [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5541",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -7491,6 +7974,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Persiana Junior | پرشیانا کودک [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4895",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -7508,6 +7998,13 @@
         {
           "name": "Barin movies",
           "url": "https://cdn.karwan.tv/barin-movies/index.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Barin movies [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4327",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -7531,6 +8028,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Niga movies [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/96",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -7548,6 +8052,13 @@
         {
           "name": "MMN MOVIES",
           "url": "http://mmn.mypsx.net:1935/live/mmnhdmovies/media_w767824203_1991.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MMN MOVIES [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/210",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -7691,6 +8202,13 @@
           "referer": "",
           "user_agent": "",
           "drm_key": ""
+        },
+        {
+          "name": "Movies thriller [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4717",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
         }
       ]
     },
@@ -7708,6 +8226,13 @@
         {
           "name": "Movies Action",
           "url": "http://shd-amg-fast.edgenextcdn.net/tx011/1080p-d/index.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Movies Action [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4716",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -13535,6 +14060,13 @@
         {
           "name": "Traffic",
           "url": "http://212.237.124.15:8686/pssend",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Traffic [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5013",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
