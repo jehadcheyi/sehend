@@ -74,7 +74,7 @@
       "streams": [
         {
           "name": "Duhok",
-          "url": "http://rahmmax.org:2052/live/88577072662804/15518509928643/601457.ts",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/19919",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -145,8 +145,8 @@
     {
       "title": "RUDAW",
       "name": "RUDAW",
-      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/3",
-      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/3",
+      "stream_url": "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
+      "url": "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -155,7 +155,7 @@
       "streams": [
         {
           "name": "RUDAW",
-          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/3",
+          "url": "https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
