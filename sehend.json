@@ -565,8 +565,8 @@
     {
       "title": "Xabir tv",
       "name": "Xabir tv",
-      "stream_url": "http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts",
-      "url": "http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309309",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309309",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -575,7 +575,7 @@
       "streams": [
         {
           "name": "Xabir tv",
-          "url": "http://m4tavrino.top:2095/live/MZM9KXkvHjzHS6/KwzDIfYXU5LnBb/169740.ts",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309309",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -587,13 +587,6 @@
           "user_agent": "",
           "drm_key": ""
         },
-        {
-          "name": "Xabir tv [Server 3]",
-          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309309",
-          "referer": "",
-          "user_agent": "",
-          "drm_key": ""
-        }
       ]
     },
     {
@@ -619,8 +612,8 @@
     {
       "title": "DEVER TV",
       "name": "DEVER TV",
-      "stream_url": "http://udvwmxiv.qvpng.com:80/live/XXHL6MRP/8AF95M75/98897.ts",
-      "url": "http://udvwmxiv.qvpng.com:80/live/XXHL6MRP/8AF95M75/98897.ts",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309290",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309290",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -629,7 +622,7 @@
       "streams": [
         {
           "name": "DEVER TV",
-          "url": "http://udvwmxiv.qvpng.com:80/live/XXHL6MRP/8AF95M75/98897.ts",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309290",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -2691,8 +2684,8 @@
     {
       "title": "Duhok sport",
       "name": "Duhok sport",
-      "stream_url": "http://22445522.info/live/po07T6DaiE/Hrvdbfuev/212838.ts",
-      "url": "http://22445522.info/live/po07T6DaiE/Hrvdbfuev/212838.ts",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309163",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309163",
       "referer": "",
       "drm_key": "",
       "user_agent": "SmartIPTV",
@@ -2701,18 +2694,11 @@
       "streams": [
         {
           "name": "Duhok sport",
-          "url": "http://22445522.info/live/po07T6DaiE/Hrvdbfuev/212838.ts",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309163",
           "referer": "",
           "user_agent": "SmartIPTV",
           "drm_key": ""
         },
-        {
-          "name": "Duhok sport [Server 2]",
-          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309163",
-          "referer": "",
-          "user_agent": "",
-          "drm_key": ""
-        }
       ]
     },
     {
@@ -2876,46 +2862,6 @@
         {
           "name": "NRT Sport HD [Server 2]",
           "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
-          "referer": "",
-          "user_agent": "",
-          "drm_key": ""
-        }
-      ]
-    },
-    {
-      "title": "FALCON SPORT 1",
-      "name": "FALCON SPORT 1",
-      "stream_url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8",
-      "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "",
-      "streams": [
-        {
-          "name": "FALCON SPORT 1",
-          "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8",
-          "referer": "",
-          "user_agent": "",
-          "drm_key": ""
-        }
-      ]
-    },
-    {
-      "title": "FALCON SPORT 2",
-      "name": "FALCON SPORT 2",
-      "stream_url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
-      "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "",
-      "streams": [
-        {
-          "name": "FALCON SPORT 2",
-          "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
