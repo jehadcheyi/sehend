@@ -2066,6 +2066,146 @@
       ]
     },
     {
+      "title": "Aro Sport HD1",
+      "name": "Aro Sport HD1",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/129",
+      "url": "http://iptv.nextnet.krd:25461/nextnet/3738/129",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.ibb.co/pR6Yj8G/aro-drama.png",
+      "streams": [
+        {
+          "name": "Aro Sport HD1",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/129",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "Aro Sport HD 2",
+      "name": "Aro Sport HD 2",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/150",
+      "url": "http://iptv.nextnet.krd:25461/nextnet/3738/150",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.ibb.co/Njzk37H/aro-sport.png",
+      "streams": [
+        {
+          "name": "Aro Sport HD 2",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/150",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "Aro Sport HD 3",
+      "name": "Aro Sport HD 3",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/200",
+      "url": "http://iptv.nextnet.krd:25461/nextnet/3738/200",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.ibb.co/Qk800Rx/aro-kids.png",
+      "streams": [
+        {
+          "name": "Aro Sport HD 3",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/200",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "Astera Sport HD",
+      "name": "Astera Sport HD",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/149",
+      "url": "http://iptv.nextnet.krd:25461/nextnet/3738/149",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.ibb.co/HnTPHHT/Astera-Sport.jpg",
+      "streams": [
+        {
+          "name": "Astera Sport HD",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/149",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "Astera Sport 2 HD",
+      "name": "Astera Sport 2 HD",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/4321",
+      "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4321",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.ibb.co/LSpF9L7/Astera-Sport.jpg",
+      "streams": [
+        {
+          "name": "Astera Sport 2 HD",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4321",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "Kurdistan Sport HD",
+      "name": "Kurdistan Sport HD",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/165",
+      "url": "http://iptv.nextnet.krd:25461/nextnet/3738/165",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.ibb.co/KNJ1YTX/kurdistan-sport-hd.png",
+      "streams": [
+        {
+          "name": "Kurdistan Sport HD",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/165",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NRT Sport HD",
+      "name": "NRT Sport HD",
+      "stream_url": "http://iptv.nextnet.krd:25461/nextnet/3738/167",
+      "url": "http://iptv.nextnet.krd:25461/nextnet/3738/167",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.ibb.co/7tzjjrZ/NRT-Sport.jpg",
+      "streams": [
+        {
+          "name": "NRT Sport HD",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/167",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "FALCON SPORT 1",
       "name": "FALCON SPORT 1",
       "stream_url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/index.m3u8",
