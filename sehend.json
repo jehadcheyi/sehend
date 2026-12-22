@@ -346,6 +346,40 @@
       ]
     },
     {
+      "title": "KURDMAX SHOW ",
+      "name": "KURDMAX SHOW ",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2289",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2289",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1xHDbUySg5nmTYu-SP0RrpNDvle9bA1WvLrAXWr4EA&s=10",
+      "streams": [
+        {
+          "name": "KURDMAX SHOW",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2289",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "KURDMAX SHOW [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/123",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "KURDMAX SHOW  [Server 3]",
+          "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71225.ts",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "Kurdmax sorani",
       "name": "Kurdmax sorani",
       "stream_url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8",
@@ -360,6 +394,26 @@
           "name": "Kurdmax sorani",
           "url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8",
           "referer": "https://www.kurdmax.tv/",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "KURDMAX SHOW SORANI",
+      "name": "KURDMAX SHOW SORANI",
+      "stream_url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
+      "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSb1xHDbUySg5nmTYu-SP0RrpNDvle9bA1WvLrAXWr4EA&s=10",
+      "streams": [
+        {
+          "name": "KURDMAX SHOW SORANI",
+          "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/71224.ts",
+          "referer": "",
           "user_agent": "",
           "drm_key": ""
         }
@@ -580,6 +634,329 @@
         {
           "name": "Welat tv [Server 2]",
           "url": "https://stream.badinan.xyz/welat/tv/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "FAMILY RAPARIN",
+      "name": "FAMILY RAPARIN",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/176301",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/176301",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "FAMILY RAPARIN",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/176301",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "FAMILY KOYA",
+      "name": "FAMILY KOYA",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309303",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309303",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "FAMILY KOYA",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309303",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "RASAN TV",
+      "name": "RASAN TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1962",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1962",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/rasan.png",
+      "streams": [
+        {
+          "name": "RASAN TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1962",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "RASAN TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/94",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "New line 1",
+      "name": "New line 1",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1031",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1031",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/GRfhKqCQ/n1.png",
+      "streams": [
+        {
+          "name": "New line 1",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1031",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "New line 1 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/112",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "New line 2",
+      "name": "New line 2",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1961",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1961",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/pxnV6zVt/n2.png",
+      "streams": [
+        {
+          "name": "New line 2",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/1961",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "New line 2 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/113",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ZED TV",
+      "name": "ZED TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/10581",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/10581",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/gzsJ584W/zed.png",
+      "streams": [
+        {
+          "name": "ZED TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/10581",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ZED TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/89",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ZED PLUS",
+      "name": "ZED PLUS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90975",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90975",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/sfr6CZwy/zed.png",
+      "streams": [
+        {
+          "name": "ZED PLUS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90975",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ZED PLUS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/99",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "RENG TV",
+      "name": "RENG TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300522",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300522",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/reng-family.png",
+      "streams": [
+        {
+          "name": "RENG TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300522",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NIGA FAMILY",
+      "name": "NIGA FAMILY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/103926",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/103926",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/niga-family.png",
+      "streams": [
+        {
+          "name": "NIGA FAMILY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/103926",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "NIGA FAMILY [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/110",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "BMC HD",
+      "name": "BMC HD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/184191",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/184191",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://bmctv.krd/images/logo.png",
+      "streams": [
+        {
+          "name": "BMC HD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/184191",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "BMC HD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/88",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QALLAT TV",
+      "name": "QALLAT TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90974",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90974",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.ibb.co/KP2yzwN/WORLD-TV-PLUS-QALLAT.jpg",
+      "streams": [
+        {
+          "name": "QALLAT TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90974",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QALLAT TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4075",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ESTA TV",
+      "name": "ESTA TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/301370",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/301370",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "ESTA TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/301370",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QALAM HD",
+      "name": "QALAM HD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307156",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307156",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/ZTJ7px4k/qalamain.png",
+      "streams": [
+        {
+          "name": "QALAM HD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307156",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QALAM HD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/3899",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1179,6 +1556,33 @@
       ]
     },
     {
+      "title": "Infinity tv",
+      "name": "Infinity tv",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308919",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308919",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://www.appcreator24.com/srv/imgs/cards/o3653569_17652249.png?v=4",
+      "streams": [
+        {
+          "name": "INFINITY TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308919",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Infinity tv",
+          "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/891401.ts",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "AVA series",
       "name": "AVA series",
       "stream_url": "http://avaserieshls.wns.live/hls/stream.m3u8",
@@ -1583,6 +1987,33 @@
         {
           "name": "SHAMS TV [Server 3]",
           "url": "https://stream.shams.tv/hls/0/stream.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "AVA FAMILY",
+      "name": "AVA FAMILY",
+      "stream_url": "https://familyhls.avatv.live/hls/stream.m3u8",
+      "url": "https://familyhls.avatv.live/hls/stream.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAxzGjDGnlp9_ZeOf329Lxt-UPrRsN94U0e95V3g705Q&s",
+      "streams": [
+        {
+          "name": "AVA FAMILY",
+          "url": "https://familyhls.avatv.live/hls/stream.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "AVA FAMILY [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4903",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -2239,6 +2670,113 @@
         {
           "name": "FALCON SPORT 2",
           "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ZAXO SPORT ",
+      "name": "ZAXO SPORT ",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307160",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307160",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcUnE3bgisztMWkooA67I3CvoLfRCpjgr_2lvIzeekqw&s=10",
+      "streams": [
+        {
+          "name": "ZAXO SPORT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307160",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ZAXO SPORT ",
+          "url": "http://familyplus.me:8080/live/32741457279124/72527616189843/427838.ts",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NRT-SPORT ",
+      "name": "NRT-SPORT ",
+      "stream_url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
+      "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-jCjj8PwO6JUNAYnBndctc6SP-NV1LTMGkrA36pjY6w&s=10",
+      "streams": [
+        {
+          "name": "NRT-SPORT ",
+          "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NRT SPORTS",
+      "name": "NRT SPORTS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/306786",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/306786",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://safiafamily.com/uploads/family/kurdish_sport/NRT_SPORT.png",
+      "streams": [
+        {
+          "name": "NRT SPORTS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/306786",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "SIMA SPORT 1",
+      "name": "SIMA SPORT 1",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309276",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309276",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "",
+      "streams": [
+        {
+          "name": "SIMA SPORT 1",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309276",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ASO SPORT",
+      "name": "ASO SPORT",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106144",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106144",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2024/05/ASO-Sport.png",
+      "streams": [
+        {
+          "name": "ASO SPORT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106144",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -2941,6 +3479,53 @@
       ]
     },
     {
+      "title": "TENNIS",
+      "name": "TENNIS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300521",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300521",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "",
+      "streams": [
+        {
+          "name": "TENNIS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300521",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MMN SPORT",
+      "name": "MMN SPORT",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/33300",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/33300",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "وەرزش Sport",
+      "logo": "https://i.postimg.cc/8NG9hZMg/MMNSPORT.png",
+      "streams": [
+        {
+          "name": "MMN SPORT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/33300",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MMN SPORT [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/213",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "Barin documentary",
       "name": "Barin documentary",
       "stream_url": "http://87.98.145.107/edge/streambarin-doc/chunks.m3u8?type=live",
@@ -3482,6 +4067,134 @@
         {
           "name": "Viasat History (Czech Republic)",
           "url": "http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MMN DOCUMENTARY",
+      "name": "MMN DOCUMENTARY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/64147",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/64147",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "Documentary",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MMN DOCUMENTARY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/64147",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MMN DOCUMENTARY [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/207",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ASTERA DOCUMENT",
+      "name": "ASTERA DOCUMENT",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90968",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90968",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "Documentary",
+      "logo": "",
+      "streams": [
+        {
+          "name": "ASTERA DOCUMENT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90968",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ASTERA DOCUMENT [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/174",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "RENG DOCUMENTARY",
+      "name": "RENG DOCUMENTARY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300523",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300523",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "Documentary",
+      "logo": "",
+      "streams": [
+        {
+          "name": "RENG DOCUMENTARY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300523",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "RENG DOCUMENTARY [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/186",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QALLAM DOCUMENTARY",
+      "name": "QALLAM DOCUMENTARY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307153",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307153",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "Documentary",
+      "logo": "",
+      "streams": [
+        {
+          "name": "QALLAM DOCUMENTARY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307153",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QALLAM DOCUMENTARY [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4365",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "BARIN DOCUMENT",
+      "name": "BARIN DOCUMENT",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309341",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309341",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "Documentary",
+      "logo": "",
+      "streams": [
+        {
+          "name": "BARIN DOCUMENT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309341",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -4432,6 +5145,33 @@
       ]
     },
     {
+      "title": "Persiana Family | پرشیانا خانواده",
+      "name": "Persiana Family | پرشیانا خانواده",
+      "stream_url": "https://familyhls.persiana.live/hls/stream.m3u8",
+      "url": "https://familyhls.persiana.live/hls/stream.m3u8",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیرانی Irani",
+      "logo": "https://raw.githubusercontent.com/shayanline/iptv-iran/main/assets/logos/PersianaFamily.fr.png",
+      "streams": [
+        {
+          "name": "Persiana Family | پرشیانا خانواده",
+          "url": "https://familyhls.persiana.live/hls/stream.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Persiana Family [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4883",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "Persiana Reality",
       "name": "Persiana Reality",
       "stream_url": "https://twohls.persiana.live/hls/stream.m3u8",
@@ -4525,6 +5265,46 @@
         {
           "name": "Khatereh TV | خاطره",
           "url": "https://radio.khatereh.online:5443/LiveApp/streams/jWF37YKCgZ0FSYTR863687974499636.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "IRAN TV",
+      "name": "IRAN TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/36081",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/36081",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیرانی Irani",
+      "logo": "",
+      "streams": [
+        {
+          "name": "IRAN TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/36081",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MBC PERSIAN",
+      "name": "MBC PERSIAN",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308876",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308876",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیرانی Irani",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MBC PERSIAN",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308876",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -6189,6 +6969,53 @@
       ]
     },
     {
+      "title": "MBC",
+      "name": "MBC",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/99850",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/99850",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "عربی Arabic",
+      "logo": "https://www.elahmad.ch/tv/mobiletv/images/mbc1.jpg?v=7",
+      "streams": [
+        {
+          "name": "MBC",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/99850",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MBC IRAQYA",
+      "name": "MBC IRAQYA",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/14444",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/14444",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "عربی Arabic",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MBC IRAQYA",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/14444",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MBC IRAQYA [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4726",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "SHOW TV",
       "name": "SHOW TV",
       "stream_url": "http://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
@@ -6269,6 +7096,773 @@
         {
           "name": "ATV [Server 2]",
           "url": "http://iptv.nextnet.krd:25461/nextnet/3738/153",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "AMOZHGARY TV",
+      "name": "AMOZHGARY TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/13498",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/13498",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/jR7GsS7B/amojgari.png",
+      "streams": [
+        {
+          "name": "AMOZHGARY TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/13498",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "AMOZHGARY TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/157",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "AMOZHGARY TV [Server 3]",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309330",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "IRAQYA KURDI",
+      "name": "IRAQYA KURDI",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/10691",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/10691",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "IRAQYA KURDI",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/10691",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "IRAQYA KURDI [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/181",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ROZHALAT",
+      "name": "ROZHALAT",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309147",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309147",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://www.rojhelat.media/wp-content/uploads/2026/01/logo-mob-2.png",
+      "streams": [
+        {
+          "name": "ROZHALAT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309147",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "FAMILY INFO",
+      "name": "FAMILY INFO",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309279",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309279",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "FAMILY INFO",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309279",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "FAMILY HAWRAMAN",
+      "name": "FAMILY HAWRAMAN",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309312",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309312",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "FAMILY HAWRAMAN",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309312",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "PARWARDA",
+      "name": "PARWARDA",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309304",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309304",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://archive.org/download/sazan_logo_gallery_image_1783896280603/PARWARDAY_HAWLER.png",
+      "streams": [
+        {
+          "name": "PARWARDA",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309304",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "PARWARDA [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/3302",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "PARWARDA [Server 3]",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309327",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "GARYAN MEDIA",
+      "name": "GARYAN MEDIA",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307161",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307161",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/garyan.png",
+      "streams": [
+        {
+          "name": "GARYAN MEDIA",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307161",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "GARYAN MEDIA [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/93",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NEW FAMILY",
+      "name": "NEW FAMILY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/306739",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/306739",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "NEW FAMILY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/306739",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "WALLA",
+      "name": "WALLA",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309144",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309144",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "WALLA",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309144",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "WALLA [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5572",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "4KURD",
+      "name": "4KURD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307144",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307144",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "4KURD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307144",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "4KURD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/225",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NRT 3",
+      "name": "NRT 3",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/11167",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/11167",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "NRT 3",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/11167",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "NRT 3 [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/194",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "PELSTANK",
+      "name": "PELSTANK",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307115",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307115",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "PELSTANK",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307115",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "PELSTANK [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/187",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QALAM AYNI",
+      "name": "QALAM AYNI",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309272",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309272",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/T23RyBnS/QALAM.png",
+      "streams": [
+        {
+          "name": "QALAM AYNI",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309272",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QALAM AYNI [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/3900",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QALAM AYNI [Server 3]",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307154",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "358",
+      "name": "358",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309093",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309093",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "358",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309093",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "HORMZYAR HD",
+      "name": "HORMZYAR HD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308890",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308890",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "HORMZYAR HD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308890",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "HORMZYAR HD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5594",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "UTV 2",
+      "name": "UTV 2",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309261",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309261",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "UTV 2",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309261",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ROZH HD",
+      "name": "ROZH HD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309297",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309297",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "ROZH HD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309297",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ROZH HD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/160",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QALAM FAMILY",
+      "name": "QALAM FAMILY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309275",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309275",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "QALAM FAMILY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309275",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "PELISTANK",
+      "name": "PELISTANK",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309301",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309301",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "PELISTANK",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309301",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "PELISTANK [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/187",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "KOMAL RAPARIN",
+      "name": "KOMAL RAPARIN",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309270",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309270",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "KOMAL RAPARIN",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309270",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "JAMAWAR TV",
+      "name": "JAMAWAR TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309294",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309294",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "JAMAWAR TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309294",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "JAMAWAR TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/108",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "DERWAZE HD",
+      "name": "DERWAZE HD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309281",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309281",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/daerwaza.png",
+      "streams": [
+        {
+          "name": "DERWAZE HD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309281",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "DERWAZE HD [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/104",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "DELAL TV",
+      "name": "DELAL TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309310",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309310",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/delal-tv.png",
+      "streams": [
+        {
+          "name": "DELAL TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309310",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "BABOLI",
+      "name": "BABOLI",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309262",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309262",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2023/05/babolly.png",
+      "streams": [
+        {
+          "name": "BABOLI",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309262",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "BABOLI [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4703",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ASMAN TV",
+      "name": "ASMAN TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106148",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106148",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "ASMAN TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106148",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "SORAN ENTERTAINMENT",
+      "name": "SORAN ENTERTAINMENT",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308255",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308255",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/Y9Tw96J5/Pics-Art-25-08-01-16-59-38-543.png",
+      "streams": [
+        {
+          "name": "SORAN ENTERTAINMENT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308255",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "SORAN ENTERTAINMENT [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5538",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "SRUSHT TV",
+      "name": "SRUSHT TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300607",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300607",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/hgh3tf3r/SRUSHT.png",
+      "streams": [
+        {
+          "name": "SRUSHT TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300607",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "SRUSHT TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/159",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "UTV HAWLER",
+      "name": "UTV HAWLER",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106145",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106145",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://utvhawler.net/images/logo.png",
+      "streams": [
+        {
+          "name": "UTV HAWLER",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106145",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "UTV HAWLER [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/155",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "JUDI",
+      "name": "JUDI",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106146",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106146",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "JUDI",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/106146",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "RANYA SITY",
+      "name": "RANYA SITY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309094",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309094",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "",
+      "streams": [
+        {
+          "name": "RANYA SITY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309094",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "IMK HD",
+      "name": "IMK HD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307980",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307980",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "کوردی Kurdi",
+      "logo": "https://i.postimg.cc/JRsFBRdb/IMK.png",
+      "streams": [
+        {
+          "name": "IMK HD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307980",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -7797,6 +9391,187 @@
       ]
     },
     {
+      "title": "QURAN PRO",
+      "name": "QURAN PRO",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308917",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308917",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "",
+      "streams": [
+        {
+          "name": "QURAN PRO",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/308917",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QURAN HD",
+      "name": "QURAN HD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309037",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309037",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "",
+      "streams": [
+        {
+          "name": "QURAN HD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309037",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QURAN HD [Server 2]",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309302",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "SUNNAT",
+      "name": "SUNNAT",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309143",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309143",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "",
+      "streams": [
+        {
+          "name": "SUNNAT",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309143",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MAJD QURAN",
+      "name": "MAJD QURAN",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284670",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284670",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MAJD QURAN",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284670",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "SUNNAT ALNABAWI",
+      "name": "SUNNAT ALNABAWI",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284672",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284672",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "",
+      "streams": [
+        {
+          "name": "SUNNAT ALNABAWI",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284672",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MAKKA LIVE",
+      "name": "MAKKA LIVE",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284671",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284671",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/quan-karim.png",
+      "streams": [
+        {
+          "name": "MAKKA LIVE",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/284671",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MIHRAB TV",
+      "name": "MIHRAB TV",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309280",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309280",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "https://i.postimg.cc/y1r0XkCp/minara.png",
+      "streams": [
+        {
+          "name": "MIHRAB TV",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309280",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MIHRAB TV [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/154",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "BARIN QURAN",
+      "name": "BARIN QURAN",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307942",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307942",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "ئیسلامی Islam",
+      "logo": "https://i.ibb.co/8g9zMNnB/WORLD-TV-PLUS-BARIN-TV.jpg",
+      "streams": [
+        {
+          "name": "BARIN QURAN",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307942",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "BARIN QURAN [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4326",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "Cartoon Network Asia HD (720p)",
       "name": "Cartoon Network Asia HD (720p)",
       "stream_url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
@@ -8118,6 +9893,349 @@
         {
           "name": "Persiana Junior | پرشیانا کودک [Server 2]",
           "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4895",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "Znar Kids",
+      "name": "Znar Kids",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309345",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309345",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "Znar Kids",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309345",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "AFARIN KIDS",
+      "name": "AFARIN KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/30522",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/30522",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "https://i.postimg.cc/2zyx7bRj/AKID.png",
+      "streams": [
+        {
+          "name": "AFARIN KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/30522",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "AFARIN KIDS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/196",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "FIRST KIDS",
+      "name": "FIRST KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309264",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309264",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "FIRST KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309264",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "JOJO MAMA",
+      "name": "JOJO MAMA",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309296",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309296",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "JOJO MAMA",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309296",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "KURDMA PEPULE",
+      "name": "KURDMA PEPULE",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309266",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309266",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "KURDMA PEPULE",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309266",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "KURDMA PEPULE [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/197",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QALAM KIDS",
+      "name": "QALAM KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309274",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309274",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "QALAM KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309274",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QALAM KIDS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4363",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "M KIDS",
+      "name": "M KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309313",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309313",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "M KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309313",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ASTERA BABY",
+      "name": "ASTERA BABY",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90971",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90971",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "ASTERA BABY",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90971",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ASTERA BABY [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/199",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "RENG KIDS",
+      "name": "RENG KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300526",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300526",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/reng-kids-1.png",
+      "streams": [
+        {
+          "name": "RENG KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/300526",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "RENG KIDS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/204",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NIGA KIDS",
+      "name": "NIGA KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307125",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307125",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "NIGA KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307125",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "NIGA KIDS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/193",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MMN KIDS",
+      "name": "MMN KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/78326",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/78326",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "https://i.postimg.cc/GdS0dL0X/mmnkid.png",
+      "streams": [
+        {
+          "name": "MMN KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/78326",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MMN KIDS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/209",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "QALLAM KIDS",
+      "name": "QALLAM KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307155",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307155",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "QALLAM KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307155",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "QALLAM KIDS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4363",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MBC BULYHOOD",
+      "name": "MBC BULYHOOD",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/9301",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/9301",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MBC BULYHOOD",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/9301",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ONE KIDS",
+      "name": "ONE KIDS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309334",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309334",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "زاروکان Kids",
+      "logo": "https://archive.org/download/sazan_logo_gallery_image_1788472849160/sazan_logo_45548.png",
+      "streams": [
+        {
+          "name": "ONE KIDS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309334",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ONE KIDS [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/5598",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -11056,6 +13174,174 @@
         {
           "name": "We TV (1080p)",
           "url": "http://23.237.104.106:8080/USA_WE_TV/index.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "Niga Movie",
+      "name": "Niga Movie",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/103927",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/103927",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "فلم Movies",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/niga-movies.png",
+      "streams": [
+        {
+          "name": "Niga Movie",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/103927",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "Niga Movie [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/96",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "ASTERA MOVIES",
+      "name": "ASTERA MOVIES",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90966",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90966",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "فلم Movies",
+      "logo": "https://mixmedia.tv/wp-content/uploads/2022/08/astera-movies.png",
+      "streams": [
+        {
+          "name": "ASTERA MOVIES",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/90966",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "ASTERA MOVIES [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/172",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MMN MOVIE",
+      "name": "MMN MOVIE",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/250007",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/250007",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "فلم Movies",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MMN MOVIE",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/250007",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MMN MOVIE [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/210",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NEW ACTION",
+      "name": "NEW ACTION",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309337",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309337",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "فلم Movies",
+      "logo": "",
+      "streams": [
+        {
+          "name": "NEW ACTION",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309337",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "NEW MOVIE",
+      "name": "NEW MOVIE",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307121",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307121",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "فلم Movies",
+      "logo": "",
+      "streams": [
+        {
+          "name": "NEW MOVIE",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/307121",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MBC PLUS",
+      "name": "MBC PLUS",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2001",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2001",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "فلم Movies",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MBC PLUS",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/2001",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "MBC MAX",
+      "name": "MBC MAX",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/29",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/29",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "فلم Movies",
+      "logo": "",
+      "streams": [
+        {
+          "name": "MBC MAX",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/29",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "MBC MAX [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4729",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -14107,6 +16393,26 @@
       ]
     },
     {
+      "title": "QALAM GEO",
+      "name": "QALAM GEO",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309271",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309271",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "World - Entertainment",
+      "logo": "https://i.postimg.cc/T23RyBnS/QALAM.png",
+      "streams": [
+        {
+          "name": "QALAM GEO",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309271",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
       "title": "Rudaw radio",
       "name": "Rudaw radio",
       "stream_url": "https://radio.rudaw.net/stream/live",
@@ -15267,6 +17573,33 @@
         {
           "name": "Yo! MTV CA (1080p)",
           "url": "https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        }
+      ]
+    },
+    {
+      "title": "K24 Documentary",
+      "name": "K24 Documentary",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309273",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309273",
+      "referer": "",
+      "drm_key": "",
+      "user_agent": "",
+      "category": "Documentary",
+      "logo": "",
+      "streams": [
+        {
+          "name": "K24 Documentary",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/309273",
+          "referer": "",
+          "user_agent": "",
+          "drm_key": ""
+        },
+        {
+          "name": "K24 Documentary [Server 2]",
+          "url": "http://iptv.nextnet.krd:25461/nextnet/3738/4362",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
