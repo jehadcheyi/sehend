@@ -1775,8 +1775,8 @@
     {
       "title": "AVA SPORT",
       "name": "AVA SPORT",
-      "stream_url": "http://rahmmax.org:2052/live/29938654291415/49071921116498/601394.ts",
-      "url": "http://rahmmax.org:2052/live/29938654291415/49071921116498/601394.ts",
+      "stream_url": "https:\/\/andam.uk\/ytlive\/avasport\/index.m3u8",
+      "url": "https:\/\/andam.uk\/ytlive\/avasport\/index.m3u8",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -1785,7 +1785,7 @@
       "streams": [
         {
           "name": "AVA SPORT",
-          "url": "http://rahmmax.org:2052/live/29938654291415/49071921116498/601394.ts",
+          "url": "https:\/\/andam.uk\/ytlive\/avasport\/index.m3u8",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
@@ -1826,26 +1826,6 @@
         {
           "name": "FALCON SPORT 2",
           "url": "https://iptv-stream-proxy.amanjmnj80.workers.dev/playlist.m3u8?url=http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/index.m3u8",
-          "referer": "",
-          "user_agent": "",
-          "drm_key": ""
-        }
-      ]
-    },
-    {
-      "title": "NRT-SPORT",
-      "name": "NRT-SPORT",
-      "stream_url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
-      "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
-      "referer": "",
-      "drm_key": "",
-      "user_agent": "",
-      "category": "وەرزش Sport",
-      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-jCjj8PwO6JUNAYnBndctc6SP-NV1LTMGkrA36pjY6w&s=10",
-      "streams": [
-        {
-          "name": "NRT-SPORT",
-          "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
