@@ -64,8 +64,8 @@
     {
       "title": "Duhok",
       "name": "Duhok",
-      "stream_url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/607499.ts",
-      "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/607499.ts",
+      "stream_url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/19919",
+      "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/19919",
       "referer": "",
       "drm_key": "",
       "user_agent": "",
@@ -74,14 +74,14 @@
       "streams": [
         {
           "name": "Duhok",
-          "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/607499.ts",
+          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/19919",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
         },
         {
           "name": "Duhok [Server 2]",
-          "url": "http://familyku.me:2095/291142475920/16275591516967bdb3a0578/19919",
+          "url": "http://rahmmax.org:2052/live/21116253178258/14909458224355/607499.ts",
           "referer": "",
           "user_agent": "",
           "drm_key": ""
